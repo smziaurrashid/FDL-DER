@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this pipeline, please cite the conference paper it extends and the data sources."
+title: "FDL-DER: Feature-Distributed Learning for Cyberattack Diagnosis and Mitigation in DER-Integrated Distribution Networks"
+abstract: >
+  Simulation-only reproducible pipeline for feature-distributed ensemble cyberattack
+  detection and closed-loop voltage recovery on a DER-integrated unbalanced IEEE 13-bus
+  feeder with three BESS, with cross-domain evaluation across EULP, UCI and OPSD load
+  profiles. Extends Tucker et al. (IEEE RWS 2024).
+authors:
+  - family-names: "Rashid"
+    given-names: "S M Zia Ur"
+    affiliation: "Department of Electrical and Computer Engineering, The University of Tulsa"
+keywords:
+  - federated machine learning
+  - split neural network
+  - DER integration
+  - distribution grid cybersecurity
+  - voltage recovery
+version: "v4"
+date-released: "2026-12-04"
+license: "MIT"
+references:
+  - type: conference-paper
+    title: "Performance Evaluation of Vertical Federated Machine Learning Against Adversarial Threats on Wide-Area Control System"
+    authors:
+      - family-names: "Tucker"
+        given-names: "Ethan"
+      - family-names: "Hossain"
+        given-names: "Rakib"
+      - family-names: "Singh"
+        given-names: "Vivek Kumar"
+    doi: "10.1109/RWS62797.2024.10799290"
+    year: 2024
+  - type: data
+    title: "ElectricityLoadDiagrams20112014"
+    authors:
+      - family-names: "Trindade"
+        given-names: "Artur"
+    doi: "10.24432/C58C86"
+    year: 2015
+  - type: data
+    title: "Open Power System Data — Household Data (version 2020-04-15)"
+    year: 2020

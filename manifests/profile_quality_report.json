@@ -1,0 +1,58 @@
+{
+  "eulp": {
+    "rows": 8064,
+    "days": 28,
+    "areas": [
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "intervals_per_day": 96,
+    "negative_values": 0,
+    "nonfinite_values": 0,
+    "min_kw": 17232.0468,
+    "max_kw": 6325388.4
+  },
+  "uci": {
+    "rows": 4032,
+    "days": 14,
+    "areas": [
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "intervals_per_day": 96,
+    "negative_values": 0,
+    "nonfinite_values": 0,
+    "min_kw": 1205.417650640495,
+    "max_kw": 9259.99846858127
+  },
+  "opsd": {
+    "rows": 4032,
+    "days": 14,
+    "areas": [
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "intervals_per_day": 96,
+    "negative_values": 0,
+    "nonfinite_values": 0,
+    "min_kw": 0.0,
+    "max_kw": 4.219999999999345
+  },
+  "opsd_raw": {
+    "rows": 4032,
+    "days": 14,
+    "areas": [
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "intervals_per_day": 96,
+    "negative_values": 0,
+    "nonfinite_values": 0,
+    "min_kw": 0.0,
+    "max_kw": 4.219999999999345
+  }
+}

@@ -1,0 +1,11 @@
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+torch==2.15.0
+OpenDSSDirect.py==0.9.4
+matplotlib==3.11.2
+pyarrow==26.0.1
+PyYAML==6.0.3
+boto3==1.44.19
+joblib==1.6.0

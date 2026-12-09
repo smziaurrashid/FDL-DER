@@ -1,0 +1,638 @@
+episode_id,load_source,source_day,source_date,family_id,cls,area,channel,waveform,onset_min,length_min,severity,params,seed,accepted
+eulp_20180107_f00_nominal,eulp,0,2018-01-07,0,0,none,none,none,534,90,nominal,{},1867269584,True
+eulp_20180107_f01_nominal,eulp,0,2018-01-07,1,1,A1,measurement,pulse,534,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",3796944993,True
+eulp_20180107_f02_nominal,eulp,0,2018-01-07,2,1,A1,measurement,ramp,534,90,nominal,"{""slope"": 0.3, ""direction"": -1}",218736789,True
+eulp_20180107_f03_nominal,eulp,0,2018-01-07,3,4,A1,control,pulse,534,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",900459227,True
+eulp_20180107_f04_nominal,eulp,0,2018-01-07,4,4,A1,control,ramp,534,90,nominal,"{""slope"": 0.3, ""direction"": 1}",333218252,True
+eulp_20180107_f05_nominal,eulp,0,2018-01-07,5,2,A2,measurement,pulse,534,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",1366096817,True
+eulp_20180107_f06_nominal,eulp,0,2018-01-07,6,2,A2,measurement,ramp,534,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2768387484,True
+eulp_20180107_f07_nominal,eulp,0,2018-01-07,7,5,A2,control,pulse,534,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 6}",3464316528,True
+eulp_20180107_f08_nominal,eulp,0,2018-01-07,8,5,A2,control,ramp,534,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1540438855,True
+eulp_20180107_f09_nominal,eulp,0,2018-01-07,9,3,A3,measurement,pulse,534,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",124070174,True
+eulp_20180107_f10_nominal,eulp,0,2018-01-07,10,3,A3,measurement,ramp,534,90,nominal,"{""slope"": 0.7, ""direction"": 1}",522629616,True
+eulp_20180107_f11_nominal,eulp,0,2018-01-07,11,6,A3,control,pulse,534,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",1766399451,True
+eulp_20180107_f12_nominal,eulp,0,2018-01-07,12,6,A3,control,ramp,534,90,nominal,"{""slope"": 0.7, ""direction"": -1}",914752819,True
+eulp_20180109_f00_nominal,eulp,1,2018-01-09,0,0,none,none,none,1110,90,nominal,{},2119633706,True
+eulp_20180109_f01_nominal,eulp,1,2018-01-09,1,1,A1,measurement,pulse,1110,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 15}",2771721371,True
+eulp_20180109_f02_nominal,eulp,1,2018-01-09,2,1,A1,measurement,ramp,1110,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2526988454,True
+eulp_20180109_f03_nominal,eulp,1,2018-01-09,3,4,A1,control,pulse,1110,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",2513632017,True
+eulp_20180109_f04_nominal,eulp,1,2018-01-09,4,4,A1,control,ramp,1110,90,nominal,"{""slope"": 0.7, ""direction"": 1}",4144083213,True
+eulp_20180109_f05_nominal,eulp,1,2018-01-09,5,2,A2,measurement,pulse,1110,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",1636037250,True
+eulp_20180109_f06_nominal,eulp,1,2018-01-09,6,2,A2,measurement,ramp,1110,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2104948734,True
+eulp_20180109_f07_nominal,eulp,1,2018-01-09,7,5,A2,control,pulse,1110,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",496261577,True
+eulp_20180109_f08_nominal,eulp,1,2018-01-09,8,5,A2,control,ramp,1110,90,nominal,"{""slope"": 0.7, ""direction"": -1}",4185701353,True
+eulp_20180109_f09_nominal,eulp,1,2018-01-09,9,3,A3,measurement,pulse,1110,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",4011729278,True
+eulp_20180109_f10_nominal,eulp,1,2018-01-09,10,3,A3,measurement,ramp,1110,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3193848886,True
+eulp_20180109_f11_nominal,eulp,1,2018-01-09,11,6,A3,control,pulse,1110,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",2884868120,True
+eulp_20180109_f12_nominal,eulp,1,2018-01-09,12,6,A3,control,ramp,1110,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3172129191,True
+eulp_20180115_f00_nominal,eulp,2,2018-01-15,0,0,none,none,none,411,90,nominal,{},43907766,True
+eulp_20180115_f01_nominal,eulp,2,2018-01-15,1,1,A1,measurement,pulse,411,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",232312437,True
+eulp_20180115_f02_nominal,eulp,2,2018-01-15,2,1,A1,measurement,ramp,411,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2661750640,True
+eulp_20180115_f03_nominal,eulp,2,2018-01-15,3,4,A1,control,pulse,411,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",1069010729,True
+eulp_20180115_f04_nominal,eulp,2,2018-01-15,4,4,A1,control,ramp,411,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3873632656,True
+eulp_20180115_f05_nominal,eulp,2,2018-01-15,5,2,A2,measurement,pulse,411,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",4002931096,True
+eulp_20180115_f06_nominal,eulp,2,2018-01-15,6,2,A2,measurement,ramp,411,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3919700474,True
+eulp_20180115_f07_nominal,eulp,2,2018-01-15,7,5,A2,control,pulse,411,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",826144753,True
+eulp_20180115_f08_nominal,eulp,2,2018-01-15,8,5,A2,control,ramp,411,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2033570606,True
+eulp_20180115_f09_nominal,eulp,2,2018-01-15,9,3,A3,measurement,pulse,411,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",2493890125,True
+eulp_20180115_f10_nominal,eulp,2,2018-01-15,10,3,A3,measurement,ramp,411,90,nominal,"{""slope"": 0.5, ""direction"": 1}",83907157,True
+eulp_20180115_f11_nominal,eulp,2,2018-01-15,11,6,A3,control,pulse,411,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",698626204,True
+eulp_20180115_f12_nominal,eulp,2,2018-01-15,12,6,A3,control,ramp,411,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3871079126,True
+eulp_20180204_f00_nominal,eulp,3,2018-02-04,0,0,none,none,none,940,90,nominal,{},186592395,True
+eulp_20180204_f01_nominal,eulp,3,2018-02-04,1,1,A1,measurement,pulse,940,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",1701340012,True
+eulp_20180204_f02_nominal,eulp,3,2018-02-04,2,1,A1,measurement,ramp,940,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1399588842,True
+eulp_20180204_f03_nominal,eulp,3,2018-02-04,3,4,A1,control,pulse,940,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 10}",1360197256,True
+eulp_20180204_f04_nominal,eulp,3,2018-02-04,4,4,A1,control,ramp,940,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1890741146,True
+eulp_20180204_f05_nominal,eulp,3,2018-02-04,5,2,A2,measurement,pulse,940,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",203298095,True
+eulp_20180204_f06_nominal,eulp,3,2018-02-04,6,2,A2,measurement,ramp,940,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3981174620,True
+eulp_20180204_f07_nominal,eulp,3,2018-02-04,7,5,A2,control,pulse,940,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",3309090976,True
+eulp_20180204_f08_nominal,eulp,3,2018-02-04,8,5,A2,control,ramp,940,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2118968893,True
+eulp_20180204_f09_nominal,eulp,3,2018-02-04,9,3,A3,measurement,pulse,940,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",3598635429,True
+eulp_20180204_f10_nominal,eulp,3,2018-02-04,10,3,A3,measurement,ramp,940,90,nominal,"{""slope"": 0.3, ""direction"": -1}",3792262535,True
+eulp_20180204_f11_nominal,eulp,3,2018-02-04,11,6,A3,control,pulse,940,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",3237542990,True
+eulp_20180204_f12_nominal,eulp,3,2018-02-04,12,6,A3,control,ramp,940,90,nominal,"{""slope"": 0.5, ""direction"": 1}",369579568,True
+eulp_20180216_f00_nominal,eulp,4,2018-02-16,0,0,none,none,none,291,90,nominal,{},1000308217,True
+eulp_20180216_f01_nominal,eulp,4,2018-02-16,1,1,A1,measurement,pulse,291,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",3615264594,True
+eulp_20180216_f02_nominal,eulp,4,2018-02-16,2,1,A1,measurement,ramp,291,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1061151349,True
+eulp_20180216_f03_nominal,eulp,4,2018-02-16,3,4,A1,control,pulse,291,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",1006084576,True
+eulp_20180216_f04_nominal,eulp,4,2018-02-16,4,4,A1,control,ramp,291,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3281306868,True
+eulp_20180216_f05_nominal,eulp,4,2018-02-16,5,2,A2,measurement,pulse,291,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",2300089507,True
+eulp_20180216_f06_nominal,eulp,4,2018-02-16,6,2,A2,measurement,ramp,291,90,nominal,"{""slope"": 0.5, ""direction"": -1}",499693044,True
+eulp_20180216_f07_nominal,eulp,4,2018-02-16,7,5,A2,control,pulse,291,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",2664774130,True
+eulp_20180216_f08_nominal,eulp,4,2018-02-16,8,5,A2,control,ramp,291,90,nominal,"{""slope"": 0.5, ""direction"": -1}",169708964,True
+eulp_20180216_f09_nominal,eulp,4,2018-02-16,9,3,A3,measurement,pulse,291,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",896070401,True
+eulp_20180216_f10_nominal,eulp,4,2018-02-16,10,3,A3,measurement,ramp,291,90,nominal,"{""slope"": 0.7, ""direction"": -1}",771221789,True
+eulp_20180216_f11_nominal,eulp,4,2018-02-16,11,6,A3,control,pulse,291,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",3799370045,True
+eulp_20180216_f12_nominal,eulp,4,2018-02-16,12,6,A3,control,ramp,291,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1112733077,True
+eulp_20180226_f00_nominal,eulp,5,2018-02-26,0,0,none,none,none,1255,90,nominal,{},2146751237,True
+eulp_20180226_f01_nominal,eulp,5,2018-02-26,1,1,A1,measurement,pulse,1255,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",3157398141,True
+eulp_20180226_f02_nominal,eulp,5,2018-02-26,2,1,A1,measurement,ramp,1255,90,nominal,"{""slope"": 0.7, ""direction"": 1}",3901639775,True
+eulp_20180226_f03_nominal,eulp,5,2018-02-26,3,4,A1,control,pulse,1255,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 10}",2169661940,True
+eulp_20180226_f04_nominal,eulp,5,2018-02-26,4,4,A1,control,ramp,1255,90,nominal,"{""slope"": 0.5, ""direction"": 1}",174438848,True
+eulp_20180226_f05_nominal,eulp,5,2018-02-26,5,2,A2,measurement,pulse,1255,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 10}",2377972186,True
+eulp_20180226_f06_nominal,eulp,5,2018-02-26,6,2,A2,measurement,ramp,1255,90,nominal,"{""slope"": 0.3, ""direction"": 1}",771446337,True
+eulp_20180226_f07_nominal,eulp,5,2018-02-26,7,5,A2,control,pulse,1255,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",1792199226,True
+eulp_20180226_f08_nominal,eulp,5,2018-02-26,8,5,A2,control,ramp,1255,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2304968489,True
+eulp_20180226_f09_nominal,eulp,5,2018-02-26,9,3,A3,measurement,pulse,1255,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",3786950689,True
+eulp_20180226_f10_nominal,eulp,5,2018-02-26,10,3,A3,measurement,ramp,1255,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3339028288,True
+eulp_20180226_f11_nominal,eulp,5,2018-02-26,11,6,A3,control,pulse,1255,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",1757872566,True
+eulp_20180226_f12_nominal,eulp,5,2018-02-26,12,6,A3,control,ramp,1255,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3634362867,True
+eulp_20180318_f00_nominal,eulp,6,2018-03-18,0,0,none,none,none,939,90,nominal,{},1484470452,True
+eulp_20180318_f01_nominal,eulp,6,2018-03-18,1,1,A1,measurement,pulse,939,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",3722523282,True
+eulp_20180318_f02_nominal,eulp,6,2018-03-18,2,1,A1,measurement,ramp,939,90,nominal,"{""slope"": 0.3, ""direction"": -1}",8574523,True
+eulp_20180318_f03_nominal,eulp,6,2018-03-18,3,4,A1,control,pulse,939,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",1109007738,True
+eulp_20180318_f04_nominal,eulp,6,2018-03-18,4,4,A1,control,ramp,939,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1101694296,True
+eulp_20180318_f05_nominal,eulp,6,2018-03-18,5,2,A2,measurement,pulse,939,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",3233807833,True
+eulp_20180318_f06_nominal,eulp,6,2018-03-18,6,2,A2,measurement,ramp,939,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2865400072,True
+eulp_20180318_f07_nominal,eulp,6,2018-03-18,7,5,A2,control,pulse,939,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",3831025915,True
+eulp_20180318_f08_nominal,eulp,6,2018-03-18,8,5,A2,control,ramp,939,90,nominal,"{""slope"": 0.3, ""direction"": 1}",749038256,True
+eulp_20180318_f09_nominal,eulp,6,2018-03-18,9,3,A3,measurement,pulse,939,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",2622578812,True
+eulp_20180318_f10_nominal,eulp,6,2018-03-18,10,3,A3,measurement,ramp,939,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1770972236,True
+eulp_20180318_f11_nominal,eulp,6,2018-03-18,11,6,A3,control,pulse,939,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",3434735110,True
+eulp_20180318_f12_nominal,eulp,6,2018-03-18,12,6,A3,control,ramp,939,90,nominal,"{""slope"": 0.5, ""direction"": 1}",4080731247,True
+eulp_20180328_f00_nominal,eulp,7,2018-03-28,0,0,none,none,none,1160,90,nominal,{},1376412485,True
+eulp_20180328_f01_nominal,eulp,7,2018-03-28,1,1,A1,measurement,pulse,1160,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",3157547278,True
+eulp_20180328_f02_nominal,eulp,7,2018-03-28,2,1,A1,measurement,ramp,1160,90,nominal,"{""slope"": 0.3, ""direction"": -1}",3120468577,True
+eulp_20180328_f03_nominal,eulp,7,2018-03-28,3,4,A1,control,pulse,1160,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",3009112851,True
+eulp_20180328_f04_nominal,eulp,7,2018-03-28,4,4,A1,control,ramp,1160,90,nominal,"{""slope"": 0.7, ""direction"": 1}",3892327596,True
+eulp_20180328_f05_nominal,eulp,7,2018-03-28,5,2,A2,measurement,pulse,1160,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",3456329328,True
+eulp_20180328_f06_nominal,eulp,7,2018-03-28,6,2,A2,measurement,ramp,1160,90,nominal,"{""slope"": 0.7, ""direction"": -1}",29692422,True
+eulp_20180328_f07_nominal,eulp,7,2018-03-28,7,5,A2,control,pulse,1160,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",554312267,True
+eulp_20180328_f08_nominal,eulp,7,2018-03-28,8,5,A2,control,ramp,1160,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3643355586,True
+eulp_20180328_f09_nominal,eulp,7,2018-03-28,9,3,A3,measurement,pulse,1160,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",55877397,True
+eulp_20180328_f10_nominal,eulp,7,2018-03-28,10,3,A3,measurement,ramp,1160,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3860324724,True
+eulp_20180328_f11_nominal,eulp,7,2018-03-28,11,6,A3,control,pulse,1160,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",925621322,True
+eulp_20180328_f12_nominal,eulp,7,2018-03-28,12,6,A3,control,ramp,1160,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3723972399,True
+eulp_20180330_f00_nominal,eulp,8,2018-03-30,0,0,none,none,none,957,90,nominal,{},3158989142,True
+eulp_20180330_f01_nominal,eulp,8,2018-03-30,1,1,A1,measurement,pulse,957,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",1038332461,True
+eulp_20180330_f02_nominal,eulp,8,2018-03-30,2,1,A1,measurement,ramp,957,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3872061913,True
+eulp_20180330_f03_nominal,eulp,8,2018-03-30,3,4,A1,control,pulse,957,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",433377551,True
+eulp_20180330_f04_nominal,eulp,8,2018-03-30,4,4,A1,control,ramp,957,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1597036533,True
+eulp_20180330_f05_nominal,eulp,8,2018-03-30,5,2,A2,measurement,pulse,957,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",3441602417,True
+eulp_20180330_f06_nominal,eulp,8,2018-03-30,6,2,A2,measurement,ramp,957,90,nominal,"{""slope"": 0.3, ""direction"": -1}",3911381951,True
+eulp_20180330_f07_nominal,eulp,8,2018-03-30,7,5,A2,control,pulse,957,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",1482996612,True
+eulp_20180330_f08_nominal,eulp,8,2018-03-30,8,5,A2,control,ramp,957,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1726747628,True
+eulp_20180330_f09_nominal,eulp,8,2018-03-30,9,3,A3,measurement,pulse,957,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",1842728222,True
+eulp_20180330_f10_nominal,eulp,8,2018-03-30,10,3,A3,measurement,ramp,957,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1587542333,True
+eulp_20180330_f11_nominal,eulp,8,2018-03-30,11,6,A3,control,pulse,957,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 15}",329899791,True
+eulp_20180330_f12_nominal,eulp,8,2018-03-30,12,6,A3,control,ramp,957,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2054320029,True
+eulp_20180402_f00_nominal,eulp,9,2018-04-02,0,0,none,none,none,241,90,nominal,{},2264115256,True
+eulp_20180402_f01_nominal,eulp,9,2018-04-02,1,1,A1,measurement,pulse,241,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 15}",859484635,True
+eulp_20180402_f02_nominal,eulp,9,2018-04-02,2,1,A1,measurement,ramp,241,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1513031625,True
+eulp_20180402_f03_nominal,eulp,9,2018-04-02,3,4,A1,control,pulse,241,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",111905796,True
+eulp_20180402_f04_nominal,eulp,9,2018-04-02,4,4,A1,control,ramp,241,90,nominal,"{""slope"": 0.3, ""direction"": -1}",721634660,True
+eulp_20180402_f05_nominal,eulp,9,2018-04-02,5,2,A2,measurement,pulse,241,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",3462296963,True
+eulp_20180402_f06_nominal,eulp,9,2018-04-02,6,2,A2,measurement,ramp,241,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2904781002,True
+eulp_20180402_f07_nominal,eulp,9,2018-04-02,7,5,A2,control,pulse,241,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",1926029033,True
+eulp_20180402_f08_nominal,eulp,9,2018-04-02,8,5,A2,control,ramp,241,90,nominal,"{""slope"": 0.7, ""direction"": 1}",423090203,True
+eulp_20180402_f09_nominal,eulp,9,2018-04-02,9,3,A3,measurement,pulse,241,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",1100895455,True
+eulp_20180402_f10_nominal,eulp,9,2018-04-02,10,3,A3,measurement,ramp,241,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2932559870,True
+eulp_20180402_f11_nominal,eulp,9,2018-04-02,11,6,A3,control,pulse,241,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",2404169817,True
+eulp_20180402_f12_nominal,eulp,9,2018-04-02,12,6,A3,control,ramp,241,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2367493742,True
+eulp_20180406_f00_nominal,eulp,10,2018-04-06,0,0,none,none,none,356,90,nominal,{},333198141,True
+eulp_20180406_f01_nominal,eulp,10,2018-04-06,1,1,A1,measurement,pulse,356,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 6}",3539644464,True
+eulp_20180406_f02_nominal,eulp,10,2018-04-06,2,1,A1,measurement,ramp,356,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1315463061,True
+eulp_20180406_f03_nominal,eulp,10,2018-04-06,3,4,A1,control,pulse,356,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",2759367324,True
+eulp_20180406_f04_nominal,eulp,10,2018-04-06,4,4,A1,control,ramp,356,90,nominal,"{""slope"": 0.5, ""direction"": 1}",770913248,True
+eulp_20180406_f05_nominal,eulp,10,2018-04-06,5,2,A2,measurement,pulse,356,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",193252973,True
+eulp_20180406_f06_nominal,eulp,10,2018-04-06,6,2,A2,measurement,ramp,356,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2399145640,True
+eulp_20180406_f07_nominal,eulp,10,2018-04-06,7,5,A2,control,pulse,356,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",3029003872,True
+eulp_20180406_f08_nominal,eulp,10,2018-04-06,8,5,A2,control,ramp,356,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2083528322,True
+eulp_20180406_f09_nominal,eulp,10,2018-04-06,9,3,A3,measurement,pulse,356,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",3049024031,True
+eulp_20180406_f10_nominal,eulp,10,2018-04-06,10,3,A3,measurement,ramp,356,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1574557856,True
+eulp_20180406_f11_nominal,eulp,10,2018-04-06,11,6,A3,control,pulse,356,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",1186298727,True
+eulp_20180406_f12_nominal,eulp,10,2018-04-06,12,6,A3,control,ramp,356,90,nominal,"{""slope"": 0.3, ""direction"": 1}",911944404,True
+eulp_20180422_f00_nominal,eulp,11,2018-04-22,0,0,none,none,none,1131,90,nominal,{},2587524477,True
+eulp_20180422_f01_nominal,eulp,11,2018-04-22,1,1,A1,measurement,pulse,1131,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",1833330507,True
+eulp_20180422_f02_nominal,eulp,11,2018-04-22,2,1,A1,measurement,ramp,1131,90,nominal,"{""slope"": 0.7, ""direction"": -1}",4259056873,True
+eulp_20180422_f03_nominal,eulp,11,2018-04-22,3,4,A1,control,pulse,1131,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 15}",2856941156,True
+eulp_20180422_f04_nominal,eulp,11,2018-04-22,4,4,A1,control,ramp,1131,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3393092031,True
+eulp_20180422_f05_nominal,eulp,11,2018-04-22,5,2,A2,measurement,pulse,1131,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",1314182006,True
+eulp_20180422_f06_nominal,eulp,11,2018-04-22,6,2,A2,measurement,ramp,1131,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3472433600,True
+eulp_20180422_f07_nominal,eulp,11,2018-04-22,7,5,A2,control,pulse,1131,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 15}",3552408720,True
+eulp_20180422_f08_nominal,eulp,11,2018-04-22,8,5,A2,control,ramp,1131,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1303834989,True
+eulp_20180422_f09_nominal,eulp,11,2018-04-22,9,3,A3,measurement,pulse,1131,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",3425583223,True
+eulp_20180422_f10_nominal,eulp,11,2018-04-22,10,3,A3,measurement,ramp,1131,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2312640692,True
+eulp_20180422_f11_nominal,eulp,11,2018-04-22,11,6,A3,control,pulse,1131,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",3541250838,True
+eulp_20180422_f12_nominal,eulp,11,2018-04-22,12,6,A3,control,ramp,1131,90,nominal,"{""slope"": 0.3, ""direction"": 1}",188823552,True
+eulp_20180510_f00_nominal,eulp,12,2018-05-10,0,0,none,none,none,1289,90,nominal,{},573879340,True
+eulp_20180510_f01_nominal,eulp,12,2018-05-10,1,1,A1,measurement,pulse,1289,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 15}",1071881842,True
+eulp_20180510_f02_nominal,eulp,12,2018-05-10,2,1,A1,measurement,ramp,1289,90,nominal,"{""slope"": 0.7, ""direction"": -1}",270876788,True
+eulp_20180510_f03_nominal,eulp,12,2018-05-10,3,4,A1,control,pulse,1289,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",71749516,True
+eulp_20180510_f04_nominal,eulp,12,2018-05-10,4,4,A1,control,ramp,1289,90,nominal,"{""slope"": 0.7, ""direction"": 1}",704934658,True
+eulp_20180510_f05_nominal,eulp,12,2018-05-10,5,2,A2,measurement,pulse,1289,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 15}",451748684,True
+eulp_20180510_f06_nominal,eulp,12,2018-05-10,6,2,A2,measurement,ramp,1289,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1601347057,True
+eulp_20180510_f07_nominal,eulp,12,2018-05-10,7,5,A2,control,pulse,1289,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",4202681088,True
+eulp_20180510_f08_nominal,eulp,12,2018-05-10,8,5,A2,control,ramp,1289,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2885425052,True
+eulp_20180510_f09_nominal,eulp,12,2018-05-10,9,3,A3,measurement,pulse,1289,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 15}",2138555713,True
+eulp_20180510_f10_nominal,eulp,12,2018-05-10,10,3,A3,measurement,ramp,1289,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2298085515,True
+eulp_20180510_f11_nominal,eulp,12,2018-05-10,11,6,A3,control,pulse,1289,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",1073268110,True
+eulp_20180510_f12_nominal,eulp,12,2018-05-10,12,6,A3,control,ramp,1289,90,nominal,"{""slope"": 0.7, ""direction"": -1}",512836770,True
+eulp_20180522_f00_nominal,eulp,13,2018-05-22,0,0,none,none,none,1237,90,nominal,{},2820094762,True
+eulp_20180522_f01_nominal,eulp,13,2018-05-22,1,1,A1,measurement,pulse,1237,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",1787393654,True
+eulp_20180522_f02_nominal,eulp,13,2018-05-22,2,1,A1,measurement,ramp,1237,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2110952904,True
+eulp_20180522_f03_nominal,eulp,13,2018-05-22,3,4,A1,control,pulse,1237,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",2912312594,True
+eulp_20180522_f04_nominal,eulp,13,2018-05-22,4,4,A1,control,ramp,1237,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1035123625,True
+eulp_20180522_f05_nominal,eulp,13,2018-05-22,5,2,A2,measurement,pulse,1237,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 15}",3323249539,True
+eulp_20180522_f06_nominal,eulp,13,2018-05-22,6,2,A2,measurement,ramp,1237,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3237879995,True
+eulp_20180522_f07_nominal,eulp,13,2018-05-22,7,5,A2,control,pulse,1237,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",3252677646,True
+eulp_20180522_f08_nominal,eulp,13,2018-05-22,8,5,A2,control,ramp,1237,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2218088625,True
+eulp_20180522_f09_nominal,eulp,13,2018-05-22,9,3,A3,measurement,pulse,1237,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 10}",3980296473,True
+eulp_20180522_f10_nominal,eulp,13,2018-05-22,10,3,A3,measurement,ramp,1237,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2042804163,True
+eulp_20180522_f11_nominal,eulp,13,2018-05-22,11,6,A3,control,pulse,1237,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 15}",527011624,True
+eulp_20180522_f12_nominal,eulp,13,2018-05-22,12,6,A3,control,ramp,1237,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2024492678,True
+eulp_20180611_f00_nominal,eulp,14,2018-06-11,0,0,none,none,none,1038,90,nominal,{},2967676197,True
+eulp_20180611_f01_nominal,eulp,14,2018-06-11,1,1,A1,measurement,pulse,1038,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",4135662168,True
+eulp_20180611_f02_nominal,eulp,14,2018-06-11,2,1,A1,measurement,ramp,1038,90,nominal,"{""slope"": 0.7, ""direction"": 1}",4189604587,True
+eulp_20180611_f03_nominal,eulp,14,2018-06-11,3,4,A1,control,pulse,1038,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 15}",901420937,True
+eulp_20180611_f04_nominal,eulp,14,2018-06-11,4,4,A1,control,ramp,1038,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1360153395,True
+eulp_20180611_f05_nominal,eulp,14,2018-06-11,5,2,A2,measurement,pulse,1038,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",2194152421,True
+eulp_20180611_f06_nominal,eulp,14,2018-06-11,6,2,A2,measurement,ramp,1038,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2613423070,True
+eulp_20180611_f07_nominal,eulp,14,2018-06-11,7,5,A2,control,pulse,1038,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 6}",1683419298,True
+eulp_20180611_f08_nominal,eulp,14,2018-06-11,8,5,A2,control,ramp,1038,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2495230301,True
+eulp_20180611_f09_nominal,eulp,14,2018-06-11,9,3,A3,measurement,pulse,1038,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",1054226944,True
+eulp_20180611_f10_nominal,eulp,14,2018-06-11,10,3,A3,measurement,ramp,1038,90,nominal,"{""slope"": 0.3, ""direction"": 1}",4257066025,True
+eulp_20180611_f11_nominal,eulp,14,2018-06-11,11,6,A3,control,pulse,1038,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",1548555546,True
+eulp_20180611_f12_nominal,eulp,14,2018-06-11,12,6,A3,control,ramp,1038,90,nominal,"{""slope"": 0.5, ""direction"": 1}",4136877086,True
+eulp_20180623_f00_nominal,eulp,15,2018-06-23,0,0,none,none,none,1057,90,nominal,{},2338251565,True
+eulp_20180623_f01_nominal,eulp,15,2018-06-23,1,1,A1,measurement,pulse,1057,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",745983367,True
+eulp_20180623_f02_nominal,eulp,15,2018-06-23,2,1,A1,measurement,ramp,1057,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1594134716,True
+eulp_20180623_f03_nominal,eulp,15,2018-06-23,3,4,A1,control,pulse,1057,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",1424993589,True
+eulp_20180623_f04_nominal,eulp,15,2018-06-23,4,4,A1,control,ramp,1057,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2313037142,True
+eulp_20180623_f05_nominal,eulp,15,2018-06-23,5,2,A2,measurement,pulse,1057,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",3783487556,True
+eulp_20180623_f06_nominal,eulp,15,2018-06-23,6,2,A2,measurement,ramp,1057,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1352962183,True
+eulp_20180623_f07_nominal,eulp,15,2018-06-23,7,5,A2,control,pulse,1057,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 15}",641135116,True
+eulp_20180623_f08_nominal,eulp,15,2018-06-23,8,5,A2,control,ramp,1057,90,nominal,"{""slope"": 0.3, ""direction"": -1}",233727830,True
+eulp_20180623_f09_nominal,eulp,15,2018-06-23,9,3,A3,measurement,pulse,1057,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",3852911806,True
+eulp_20180623_f10_nominal,eulp,15,2018-06-23,10,3,A3,measurement,ramp,1057,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2740585351,True
+eulp_20180623_f11_nominal,eulp,15,2018-06-23,11,6,A3,control,pulse,1057,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",905463781,True
+eulp_20180623_f12_nominal,eulp,15,2018-06-23,12,6,A3,control,ramp,1057,90,nominal,"{""slope"": 0.7, ""direction"": -1}",911417783,True
+eulp_20180702_f00_nominal,eulp,16,2018-07-02,0,0,none,none,none,137,90,nominal,{},2319297342,True
+eulp_20180702_f01_nominal,eulp,16,2018-07-02,1,1,A1,measurement,pulse,137,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",1254865998,True
+eulp_20180702_f02_nominal,eulp,16,2018-07-02,2,1,A1,measurement,ramp,137,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3306773956,True
+eulp_20180702_f03_nominal,eulp,16,2018-07-02,3,4,A1,control,pulse,137,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",3294380005,True
+eulp_20180702_f04_nominal,eulp,16,2018-07-02,4,4,A1,control,ramp,137,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3107093707,True
+eulp_20180702_f05_nominal,eulp,16,2018-07-02,5,2,A2,measurement,pulse,137,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 10}",1847023213,True
+eulp_20180702_f06_nominal,eulp,16,2018-07-02,6,2,A2,measurement,ramp,137,90,nominal,"{""slope"": 0.3, ""direction"": -1}",430508183,True
+eulp_20180702_f07_nominal,eulp,16,2018-07-02,7,5,A2,control,pulse,137,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",2328498059,True
+eulp_20180702_f08_nominal,eulp,16,2018-07-02,8,5,A2,control,ramp,137,90,nominal,"{""slope"": 0.3, ""direction"": 1}",791975065,True
+eulp_20180702_f09_nominal,eulp,16,2018-07-02,9,3,A3,measurement,pulse,137,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",596390543,True
+eulp_20180702_f10_nominal,eulp,16,2018-07-02,10,3,A3,measurement,ramp,137,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2532754218,True
+eulp_20180702_f11_nominal,eulp,16,2018-07-02,11,6,A3,control,pulse,137,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",3272257393,True
+eulp_20180702_f12_nominal,eulp,16,2018-07-02,12,6,A3,control,ramp,137,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2093775964,True
+eulp_20180724_f00_nominal,eulp,17,2018-07-24,0,0,none,none,none,522,90,nominal,{},3626281621,True
+eulp_20180724_f01_nominal,eulp,17,2018-07-24,1,1,A1,measurement,pulse,522,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",3074623772,True
+eulp_20180724_f02_nominal,eulp,17,2018-07-24,2,1,A1,measurement,ramp,522,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1845772215,True
+eulp_20180724_f03_nominal,eulp,17,2018-07-24,3,4,A1,control,pulse,522,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",1849249587,True
+eulp_20180724_f04_nominal,eulp,17,2018-07-24,4,4,A1,control,ramp,522,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2402313867,True
+eulp_20180724_f05_nominal,eulp,17,2018-07-24,5,2,A2,measurement,pulse,522,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",2373398955,True
+eulp_20180724_f06_nominal,eulp,17,2018-07-24,6,2,A2,measurement,ramp,522,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3997350931,True
+eulp_20180724_f07_nominal,eulp,17,2018-07-24,7,5,A2,control,pulse,522,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 10}",4108589270,True
+eulp_20180724_f08_nominal,eulp,17,2018-07-24,8,5,A2,control,ramp,522,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1268205400,True
+eulp_20180724_f09_nominal,eulp,17,2018-07-24,9,3,A3,measurement,pulse,522,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",2398957607,True
+eulp_20180724_f10_nominal,eulp,17,2018-07-24,10,3,A3,measurement,ramp,522,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2195834842,True
+eulp_20180724_f11_nominal,eulp,17,2018-07-24,11,6,A3,control,pulse,522,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",2595489973,True
+eulp_20180724_f12_nominal,eulp,17,2018-07-24,12,6,A3,control,ramp,522,90,nominal,"{""slope"": 0.5, ""direction"": -1}",4189222225,True
+eulp_20180804_f00_nominal,eulp,18,2018-08-04,0,0,none,none,none,879,90,nominal,{},2899770340,True
+eulp_20180804_f01_nominal,eulp,18,2018-08-04,1,1,A1,measurement,pulse,879,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",2859320967,True
+eulp_20180804_f02_nominal,eulp,18,2018-08-04,2,1,A1,measurement,ramp,879,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2956848121,True
+eulp_20180804_f03_nominal,eulp,18,2018-08-04,3,4,A1,control,pulse,879,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",2200244375,True
+eulp_20180804_f04_nominal,eulp,18,2018-08-04,4,4,A1,control,ramp,879,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2376708106,True
+eulp_20180804_f05_nominal,eulp,18,2018-08-04,5,2,A2,measurement,pulse,879,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",1733670407,True
+eulp_20180804_f06_nominal,eulp,18,2018-08-04,6,2,A2,measurement,ramp,879,90,nominal,"{""slope"": 0.3, ""direction"": 1}",30927843,True
+eulp_20180804_f07_nominal,eulp,18,2018-08-04,7,5,A2,control,pulse,879,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",3853942351,True
+eulp_20180804_f08_nominal,eulp,18,2018-08-04,8,5,A2,control,ramp,879,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1725232041,True
+eulp_20180804_f09_nominal,eulp,18,2018-08-04,9,3,A3,measurement,pulse,879,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 10}",3068929330,True
+eulp_20180804_f10_nominal,eulp,18,2018-08-04,10,3,A3,measurement,ramp,879,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1374112435,True
+eulp_20180804_f11_nominal,eulp,18,2018-08-04,11,6,A3,control,pulse,879,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",1310000810,True
+eulp_20180804_f12_nominal,eulp,18,2018-08-04,12,6,A3,control,ramp,879,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1902671819,True
+eulp_20180816_f00_nominal,eulp,19,2018-08-16,0,0,none,none,none,1243,90,nominal,{},2906865236,True
+eulp_20180816_f01_nominal,eulp,19,2018-08-16,1,1,A1,measurement,pulse,1243,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",3566503933,True
+eulp_20180816_f02_nominal,eulp,19,2018-08-16,2,1,A1,measurement,ramp,1243,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2238311338,True
+eulp_20180816_f03_nominal,eulp,19,2018-08-16,3,4,A1,control,pulse,1243,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",127915216,True
+eulp_20180816_f04_nominal,eulp,19,2018-08-16,4,4,A1,control,ramp,1243,90,nominal,"{""slope"": 0.7, ""direction"": 1}",934493779,True
+eulp_20180816_f05_nominal,eulp,19,2018-08-16,5,2,A2,measurement,pulse,1243,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 10}",2028434166,True
+eulp_20180816_f06_nominal,eulp,19,2018-08-16,6,2,A2,measurement,ramp,1243,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3546921332,True
+eulp_20180816_f07_nominal,eulp,19,2018-08-16,7,5,A2,control,pulse,1243,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",3733941163,True
+eulp_20180816_f08_nominal,eulp,19,2018-08-16,8,5,A2,control,ramp,1243,90,nominal,"{""slope"": 0.3, ""direction"": -1}",3684782865,True
+eulp_20180816_f09_nominal,eulp,19,2018-08-16,9,3,A3,measurement,pulse,1243,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",3629380367,True
+eulp_20180816_f10_nominal,eulp,19,2018-08-16,10,3,A3,measurement,ramp,1243,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3928613506,True
+eulp_20180816_f11_nominal,eulp,19,2018-08-16,11,6,A3,control,pulse,1243,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 15}",1652508591,True
+eulp_20180816_f12_nominal,eulp,19,2018-08-16,12,6,A3,control,ramp,1243,90,nominal,"{""slope"": 0.3, ""direction"": -1}",689702922,True
+eulp_20180904_f00_nominal,eulp,20,2018-09-04,0,0,none,none,none,272,90,nominal,{},114771203,True
+eulp_20180904_f01_nominal,eulp,20,2018-09-04,1,1,A1,measurement,pulse,272,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",405338340,True
+eulp_20180904_f02_nominal,eulp,20,2018-09-04,2,1,A1,measurement,ramp,272,90,nominal,"{""slope"": 0.5, ""direction"": 1}",4028773587,True
+eulp_20180904_f03_nominal,eulp,20,2018-09-04,3,4,A1,control,pulse,272,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",2337953450,True
+eulp_20180904_f04_nominal,eulp,20,2018-09-04,4,4,A1,control,ramp,272,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2175409705,True
+eulp_20180904_f05_nominal,eulp,20,2018-09-04,5,2,A2,measurement,pulse,272,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",2831665008,True
+eulp_20180904_f06_nominal,eulp,20,2018-09-04,6,2,A2,measurement,ramp,272,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2998815004,True
+eulp_20180904_f07_nominal,eulp,20,2018-09-04,7,5,A2,control,pulse,272,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",2632503376,True
+eulp_20180904_f08_nominal,eulp,20,2018-09-04,8,5,A2,control,ramp,272,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2918051085,True
+eulp_20180904_f09_nominal,eulp,20,2018-09-04,9,3,A3,measurement,pulse,272,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",468819732,True
+eulp_20180904_f10_nominal,eulp,20,2018-09-04,10,3,A3,measurement,ramp,272,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1383080621,True
+eulp_20180904_f11_nominal,eulp,20,2018-09-04,11,6,A3,control,pulse,272,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",1098911987,True
+eulp_20180904_f12_nominal,eulp,20,2018-09-04,12,6,A3,control,ramp,272,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2154458656,True
+eulp_20180930_f00_nominal,eulp,21,2018-09-30,0,0,none,none,none,521,90,nominal,{},3147649937,True
+eulp_20180930_f01_nominal,eulp,21,2018-09-30,1,1,A1,measurement,pulse,521,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",4177249274,True
+eulp_20180930_f02_nominal,eulp,21,2018-09-30,2,1,A1,measurement,ramp,521,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2473731944,True
+eulp_20180930_f03_nominal,eulp,21,2018-09-30,3,4,A1,control,pulse,521,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 10}",3031669739,True
+eulp_20180930_f04_nominal,eulp,21,2018-09-30,4,4,A1,control,ramp,521,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3882317949,True
+eulp_20180930_f05_nominal,eulp,21,2018-09-30,5,2,A2,measurement,pulse,521,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 15}",702551795,True
+eulp_20180930_f06_nominal,eulp,21,2018-09-30,6,2,A2,measurement,ramp,521,90,nominal,"{""slope"": 0.5, ""direction"": -1}",689249550,True
+eulp_20180930_f07_nominal,eulp,21,2018-09-30,7,5,A2,control,pulse,521,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",72484260,True
+eulp_20180930_f08_nominal,eulp,21,2018-09-30,8,5,A2,control,ramp,521,90,nominal,"{""slope"": 0.7, ""direction"": 1}",834781878,True
+eulp_20180930_f09_nominal,eulp,21,2018-09-30,9,3,A3,measurement,pulse,521,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",2233420107,True
+eulp_20180930_f10_nominal,eulp,21,2018-09-30,10,3,A3,measurement,ramp,521,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1604852699,True
+eulp_20180930_f11_nominal,eulp,21,2018-09-30,11,6,A3,control,pulse,521,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 15}",1548426487,True
+eulp_20180930_f12_nominal,eulp,21,2018-09-30,12,6,A3,control,ramp,521,90,nominal,"{""slope"": 0.5, ""direction"": 1}",426985002,True
+eulp_20181012_f00_nominal,eulp,22,2018-10-12,0,0,none,none,none,685,90,nominal,{},324155537,True
+eulp_20181012_f01_nominal,eulp,22,2018-10-12,1,1,A1,measurement,pulse,685,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",1430361810,True
+eulp_20181012_f02_nominal,eulp,22,2018-10-12,2,1,A1,measurement,ramp,685,90,nominal,"{""slope"": 0.7, ""direction"": -1}",4228995635,True
+eulp_20181012_f03_nominal,eulp,22,2018-10-12,3,4,A1,control,pulse,685,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",439036628,True
+eulp_20181012_f04_nominal,eulp,22,2018-10-12,4,4,A1,control,ramp,685,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1699076564,True
+eulp_20181012_f05_nominal,eulp,22,2018-10-12,5,2,A2,measurement,pulse,685,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",706929279,True
+eulp_20181012_f06_nominal,eulp,22,2018-10-12,6,2,A2,measurement,ramp,685,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2327681918,True
+eulp_20181012_f07_nominal,eulp,22,2018-10-12,7,5,A2,control,pulse,685,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",1211782896,True
+eulp_20181012_f08_nominal,eulp,22,2018-10-12,8,5,A2,control,ramp,685,90,nominal,"{""slope"": 0.5, ""direction"": -1}",611987788,True
+eulp_20181012_f09_nominal,eulp,22,2018-10-12,9,3,A3,measurement,pulse,685,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",2437619727,True
+eulp_20181012_f10_nominal,eulp,22,2018-10-12,10,3,A3,measurement,ramp,685,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1904626895,True
+eulp_20181012_f11_nominal,eulp,22,2018-10-12,11,6,A3,control,pulse,685,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",1239765962,True
+eulp_20181012_f12_nominal,eulp,22,2018-10-12,12,6,A3,control,ramp,685,90,nominal,"{""slope"": 0.7, ""direction"": -1}",122206473,True
+eulp_20181029_f00_nominal,eulp,23,2018-10-29,0,0,none,none,none,1032,90,nominal,{},3410713936,True
+eulp_20181029_f01_nominal,eulp,23,2018-10-29,1,1,A1,measurement,pulse,1032,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 15}",3737134493,True
+eulp_20181029_f02_nominal,eulp,23,2018-10-29,2,1,A1,measurement,ramp,1032,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2805652150,True
+eulp_20181029_f03_nominal,eulp,23,2018-10-29,3,4,A1,control,pulse,1032,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",179526982,True
+eulp_20181029_f04_nominal,eulp,23,2018-10-29,4,4,A1,control,ramp,1032,90,nominal,"{""slope"": 0.5, ""direction"": -1}",547655315,True
+eulp_20181029_f05_nominal,eulp,23,2018-10-29,5,2,A2,measurement,pulse,1032,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 10}",4157924689,True
+eulp_20181029_f06_nominal,eulp,23,2018-10-29,6,2,A2,measurement,ramp,1032,90,nominal,"{""slope"": 0.3, ""direction"": 1}",839639222,True
+eulp_20181029_f07_nominal,eulp,23,2018-10-29,7,5,A2,control,pulse,1032,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",1327741812,True
+eulp_20181029_f08_nominal,eulp,23,2018-10-29,8,5,A2,control,ramp,1032,90,nominal,"{""slope"": 0.5, ""direction"": 1}",353455970,True
+eulp_20181029_f09_nominal,eulp,23,2018-10-29,9,3,A3,measurement,pulse,1032,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",464399409,True
+eulp_20181029_f10_nominal,eulp,23,2018-10-29,10,3,A3,measurement,ramp,1032,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2475944228,True
+eulp_20181029_f11_nominal,eulp,23,2018-10-29,11,6,A3,control,pulse,1032,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",1851318519,True
+eulp_20181029_f12_nominal,eulp,23,2018-10-29,12,6,A3,control,ramp,1032,90,nominal,"{""slope"": 0.5, ""direction"": 1}",4059270671,True
+eulp_20181121_f00_nominal,eulp,24,2018-11-21,0,0,none,none,none,599,90,nominal,{},4188089878,True
+eulp_20181121_f01_nominal,eulp,24,2018-11-21,1,1,A1,measurement,pulse,599,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",9515003,True
+eulp_20181121_f02_nominal,eulp,24,2018-11-21,2,1,A1,measurement,ramp,599,90,nominal,"{""slope"": 0.7, ""direction"": -1}",974163309,True
+eulp_20181121_f03_nominal,eulp,24,2018-11-21,3,4,A1,control,pulse,599,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",550519477,True
+eulp_20181121_f04_nominal,eulp,24,2018-11-21,4,4,A1,control,ramp,599,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2571635336,True
+eulp_20181121_f05_nominal,eulp,24,2018-11-21,5,2,A2,measurement,pulse,599,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 15}",911890054,True
+eulp_20181121_f06_nominal,eulp,24,2018-11-21,6,2,A2,measurement,ramp,599,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2109891049,True
+eulp_20181121_f07_nominal,eulp,24,2018-11-21,7,5,A2,control,pulse,599,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 10}",2391374664,True
+eulp_20181121_f08_nominal,eulp,24,2018-11-21,8,5,A2,control,ramp,599,90,nominal,"{""slope"": 0.3, ""direction"": -1}",766402769,True
+eulp_20181121_f09_nominal,eulp,24,2018-11-21,9,3,A3,measurement,pulse,599,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 15}",2735909522,True
+eulp_20181121_f10_nominal,eulp,24,2018-11-21,10,3,A3,measurement,ramp,599,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3084027135,True
+eulp_20181121_f11_nominal,eulp,24,2018-11-21,11,6,A3,control,pulse,599,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",2467433771,True
+eulp_20181121_f12_nominal,eulp,24,2018-11-21,12,6,A3,control,ramp,599,90,nominal,"{""slope"": 0.5, ""direction"": 1}",871023595,True
+eulp_20181124_f00_nominal,eulp,25,2018-11-24,0,0,none,none,none,576,90,nominal,{},2316264305,True
+eulp_20181124_f01_nominal,eulp,25,2018-11-24,1,1,A1,measurement,pulse,576,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",4225280666,True
+eulp_20181124_f02_nominal,eulp,25,2018-11-24,2,1,A1,measurement,ramp,576,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1692185836,True
+eulp_20181124_f03_nominal,eulp,25,2018-11-24,3,4,A1,control,pulse,576,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 10}",4291559664,True
+eulp_20181124_f04_nominal,eulp,25,2018-11-24,4,4,A1,control,ramp,576,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1868251287,True
+eulp_20181124_f05_nominal,eulp,25,2018-11-24,5,2,A2,measurement,pulse,576,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",3748039170,True
+eulp_20181124_f06_nominal,eulp,25,2018-11-24,6,2,A2,measurement,ramp,576,90,nominal,"{""slope"": 0.7, ""direction"": 1}",706021465,True
+eulp_20181124_f07_nominal,eulp,25,2018-11-24,7,5,A2,control,pulse,576,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",714200858,True
+eulp_20181124_f08_nominal,eulp,25,2018-11-24,8,5,A2,control,ramp,576,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2590356235,True
+eulp_20181124_f09_nominal,eulp,25,2018-11-24,9,3,A3,measurement,pulse,576,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",222705733,True
+eulp_20181124_f10_nominal,eulp,25,2018-11-24,10,3,A3,measurement,ramp,576,90,nominal,"{""slope"": 0.3, ""direction"": -1}",3950003828,True
+eulp_20181124_f11_nominal,eulp,25,2018-11-24,11,6,A3,control,pulse,576,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",2637887406,True
+eulp_20181124_f12_nominal,eulp,25,2018-11-24,12,6,A3,control,ramp,576,90,nominal,"{""slope"": 0.5, ""direction"": -1}",248846585,True
+eulp_20181212_f00_nominal,eulp,26,2018-12-12,0,0,none,none,none,547,90,nominal,{},2027111816,True
+eulp_20181212_f01_nominal,eulp,26,2018-12-12,1,1,A1,measurement,pulse,547,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",1290903580,True
+eulp_20181212_f02_nominal,eulp,26,2018-12-12,2,1,A1,measurement,ramp,547,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3781602329,True
+eulp_20181212_f03_nominal,eulp,26,2018-12-12,3,4,A1,control,pulse,547,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",3893940902,True
+eulp_20181212_f04_nominal,eulp,26,2018-12-12,4,4,A1,control,ramp,547,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3806222125,True
+eulp_20181212_f05_nominal,eulp,26,2018-12-12,5,2,A2,measurement,pulse,547,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",4056816704,True
+eulp_20181212_f06_nominal,eulp,26,2018-12-12,6,2,A2,measurement,ramp,547,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2035408750,True
+eulp_20181212_f07_nominal,eulp,26,2018-12-12,7,5,A2,control,pulse,547,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",1765714327,True
+eulp_20181212_f08_nominal,eulp,26,2018-12-12,8,5,A2,control,ramp,547,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2050768013,True
+eulp_20181212_f09_nominal,eulp,26,2018-12-12,9,3,A3,measurement,pulse,547,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",1400191468,True
+eulp_20181212_f10_nominal,eulp,26,2018-12-12,10,3,A3,measurement,ramp,547,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1081205354,True
+eulp_20181212_f11_nominal,eulp,26,2018-12-12,11,6,A3,control,pulse,547,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",1228614417,True
+eulp_20181212_f12_nominal,eulp,26,2018-12-12,12,6,A3,control,ramp,547,90,nominal,"{""slope"": 0.5, ""direction"": 1}",12040404,True
+eulp_20181228_f00_nominal,eulp,27,2018-12-28,0,0,none,none,none,602,90,nominal,{},2623981599,True
+eulp_20181228_f01_nominal,eulp,27,2018-12-28,1,1,A1,measurement,pulse,602,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",1657705601,True
+eulp_20181228_f02_nominal,eulp,27,2018-12-28,2,1,A1,measurement,ramp,602,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3712349301,True
+eulp_20181228_f03_nominal,eulp,27,2018-12-28,3,4,A1,control,pulse,602,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 10}",3102651512,True
+eulp_20181228_f04_nominal,eulp,27,2018-12-28,4,4,A1,control,ramp,602,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1328578343,True
+eulp_20181228_f05_nominal,eulp,27,2018-12-28,5,2,A2,measurement,pulse,602,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",543864690,True
+eulp_20181228_f06_nominal,eulp,27,2018-12-28,6,2,A2,measurement,ramp,602,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1386549912,True
+eulp_20181228_f07_nominal,eulp,27,2018-12-28,7,5,A2,control,pulse,602,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 15}",2698408635,True
+eulp_20181228_f08_nominal,eulp,27,2018-12-28,8,5,A2,control,ramp,602,90,nominal,"{""slope"": 0.5, ""direction"": 1}",921379968,True
+eulp_20181228_f09_nominal,eulp,27,2018-12-28,9,3,A3,measurement,pulse,602,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",485987636,True
+eulp_20181228_f10_nominal,eulp,27,2018-12-28,10,3,A3,measurement,ramp,602,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2632661516,True
+eulp_20181228_f11_nominal,eulp,27,2018-12-28,11,6,A3,control,pulse,602,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",2026854571,True
+eulp_20181228_f12_nominal,eulp,27,2018-12-28,12,6,A3,control,ramp,602,90,nominal,"{""slope"": 0.5, ""direction"": -1}",53872396,True
+uci_20140115_f00_nominal,uci,1,2014-01-15,0,0,none,none,none,611,90,nominal,{},2955274091,True
+uci_20140115_f01_nominal,uci,1,2014-01-15,1,1,A1,measurement,pulse,611,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",160358217,True
+uci_20140115_f02_nominal,uci,1,2014-01-15,2,1,A1,measurement,ramp,611,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3671529244,True
+uci_20140115_f03_nominal,uci,1,2014-01-15,3,4,A1,control,pulse,611,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",3232583516,True
+uci_20140115_f04_nominal,uci,1,2014-01-15,4,4,A1,control,ramp,611,90,nominal,"{""slope"": 0.7, ""direction"": -1}",4013425208,True
+uci_20140115_f05_nominal,uci,1,2014-01-15,5,2,A2,measurement,pulse,611,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",3621276444,True
+uci_20140115_f06_nominal,uci,1,2014-01-15,6,2,A2,measurement,ramp,611,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2352132565,True
+uci_20140115_f07_nominal,uci,1,2014-01-15,7,5,A2,control,pulse,611,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 15}",1975557697,True
+uci_20140115_f08_nominal,uci,1,2014-01-15,8,5,A2,control,ramp,611,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1767248983,True
+uci_20140115_f09_nominal,uci,1,2014-01-15,9,3,A3,measurement,pulse,611,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 6}",658055582,True
+uci_20140115_f10_nominal,uci,1,2014-01-15,10,3,A3,measurement,ramp,611,90,nominal,"{""slope"": 0.7, ""direction"": -1}",242598461,True
+uci_20140115_f11_nominal,uci,1,2014-01-15,11,6,A3,control,pulse,611,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",608244860,True
+uci_20140115_f12_nominal,uci,1,2014-01-15,12,6,A3,control,ramp,611,90,nominal,"{""slope"": 0.3, ""direction"": -1}",877202891,True
+uci_20140216_f00_nominal,uci,3,2014-02-16,0,0,none,none,none,384,90,nominal,{},2527613922,True
+uci_20140216_f01_nominal,uci,3,2014-02-16,1,1,A1,measurement,pulse,384,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",2890683410,True
+uci_20140216_f02_nominal,uci,3,2014-02-16,2,1,A1,measurement,ramp,384,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3725489839,True
+uci_20140216_f03_nominal,uci,3,2014-02-16,3,4,A1,control,pulse,384,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",455313588,True
+uci_20140216_f04_nominal,uci,3,2014-02-16,4,4,A1,control,ramp,384,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2136270385,True
+uci_20140216_f05_nominal,uci,3,2014-02-16,5,2,A2,measurement,pulse,384,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",2886740135,True
+uci_20140216_f06_nominal,uci,3,2014-02-16,6,2,A2,measurement,ramp,384,90,nominal,"{""slope"": 0.3, ""direction"": -1}",4121057921,True
+uci_20140216_f07_nominal,uci,3,2014-02-16,7,5,A2,control,pulse,384,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",2272212787,True
+uci_20140216_f08_nominal,uci,3,2014-02-16,8,5,A2,control,ramp,384,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1094360429,True
+uci_20140216_f09_nominal,uci,3,2014-02-16,9,3,A3,measurement,pulse,384,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",1915038351,True
+uci_20140216_f10_nominal,uci,3,2014-02-16,10,3,A3,measurement,ramp,384,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1276809905,True
+uci_20140216_f11_nominal,uci,3,2014-02-16,11,6,A3,control,pulse,384,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",746744522,True
+uci_20140216_f12_nominal,uci,3,2014-02-16,12,6,A3,control,ramp,384,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2035365209,True
+uci_20140402_f00_nominal,uci,5,2014-04-02,0,0,none,none,none,1050,90,nominal,{},3455196897,True
+uci_20140402_f01_nominal,uci,5,2014-04-02,1,1,A1,measurement,pulse,1050,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",3211539339,True
+uci_20140402_f02_nominal,uci,5,2014-04-02,2,1,A1,measurement,ramp,1050,90,nominal,"{""slope"": 0.7, ""direction"": 1}",604271772,True
+uci_20140402_f03_nominal,uci,5,2014-04-02,3,4,A1,control,pulse,1050,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",3998533608,True
+uci_20140402_f04_nominal,uci,5,2014-04-02,4,4,A1,control,ramp,1050,90,nominal,"{""slope"": 0.5, ""direction"": -1}",923306812,True
+uci_20140402_f05_nominal,uci,5,2014-04-02,5,2,A2,measurement,pulse,1050,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",1126393376,True
+uci_20140402_f06_nominal,uci,5,2014-04-02,6,2,A2,measurement,ramp,1050,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2525506254,True
+uci_20140402_f07_nominal,uci,5,2014-04-02,7,5,A2,control,pulse,1050,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 10}",2649832484,True
+uci_20140402_f08_nominal,uci,5,2014-04-02,8,5,A2,control,ramp,1050,90,nominal,"{""slope"": 0.3, ""direction"": -1}",27790309,True
+uci_20140402_f09_nominal,uci,5,2014-04-02,9,3,A3,measurement,pulse,1050,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",1575340945,True
+uci_20140402_f10_nominal,uci,5,2014-04-02,10,3,A3,measurement,ramp,1050,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2311332404,True
+uci_20140402_f11_nominal,uci,5,2014-04-02,11,6,A3,control,pulse,1050,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",3534068011,True
+uci_20140402_f12_nominal,uci,5,2014-04-02,12,6,A3,control,ramp,1050,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1469497550,True
+uci_20140611_f00_nominal,uci,7,2014-06-11,0,0,none,none,none,896,90,nominal,{},3036350115,True
+uci_20140611_f01_nominal,uci,7,2014-06-11,1,1,A1,measurement,pulse,896,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",2172963357,True
+uci_20140611_f02_nominal,uci,7,2014-06-11,2,1,A1,measurement,ramp,896,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1378495223,True
+uci_20140611_f03_nominal,uci,7,2014-06-11,3,4,A1,control,pulse,896,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",2693372584,True
+uci_20140611_f04_nominal,uci,7,2014-06-11,4,4,A1,control,ramp,896,90,nominal,"{""slope"": 0.7, ""direction"": 1}",293604092,True
+uci_20140611_f05_nominal,uci,7,2014-06-11,5,2,A2,measurement,pulse,896,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",2730237986,True
+uci_20140611_f06_nominal,uci,7,2014-06-11,6,2,A2,measurement,ramp,896,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3495221298,True
+uci_20140611_f07_nominal,uci,7,2014-06-11,7,5,A2,control,pulse,896,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",3602501566,True
+uci_20140611_f08_nominal,uci,7,2014-06-11,8,5,A2,control,ramp,896,90,nominal,"{""slope"": 0.3, ""direction"": -1}",269411740,True
+uci_20140611_f09_nominal,uci,7,2014-06-11,9,3,A3,measurement,pulse,896,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",27847221,True
+uci_20140611_f10_nominal,uci,7,2014-06-11,10,3,A3,measurement,ramp,896,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1879242904,True
+uci_20140611_f11_nominal,uci,7,2014-06-11,11,6,A3,control,pulse,896,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",4287785084,True
+uci_20140611_f12_nominal,uci,7,2014-06-11,12,6,A3,control,ramp,896,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2541381119,True
+uci_20140816_f00_nominal,uci,9,2014-08-16,0,0,none,none,none,1291,90,nominal,{},708305656,True
+uci_20140816_f01_nominal,uci,9,2014-08-16,1,1,A1,measurement,pulse,1291,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",3613220742,True
+uci_20140816_f02_nominal,uci,9,2014-08-16,2,1,A1,measurement,ramp,1291,90,nominal,"{""slope"": 0.7, ""direction"": -1}",709650087,True
+uci_20140816_f03_nominal,uci,9,2014-08-16,3,4,A1,control,pulse,1291,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",157461968,True
+uci_20140816_f04_nominal,uci,9,2014-08-16,4,4,A1,control,ramp,1291,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1311564448,True
+uci_20140816_f05_nominal,uci,9,2014-08-16,5,2,A2,measurement,pulse,1291,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",1050887057,True
+uci_20140816_f06_nominal,uci,9,2014-08-16,6,2,A2,measurement,ramp,1291,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3231184444,True
+uci_20140816_f07_nominal,uci,9,2014-08-16,7,5,A2,control,pulse,1291,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",1577816772,True
+uci_20140816_f08_nominal,uci,9,2014-08-16,8,5,A2,control,ramp,1291,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2302698140,True
+uci_20140816_f09_nominal,uci,9,2014-08-16,9,3,A3,measurement,pulse,1291,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",3019183683,True
+uci_20140816_f10_nominal,uci,9,2014-08-16,10,3,A3,measurement,ramp,1291,90,nominal,"{""slope"": 0.3, ""direction"": -1}",113243642,True
+uci_20140816_f11_nominal,uci,9,2014-08-16,11,6,A3,control,pulse,1291,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",163928033,True
+uci_20140816_f12_nominal,uci,9,2014-08-16,12,6,A3,control,ramp,1291,90,nominal,"{""slope"": 0.3, ""direction"": -1}",475025042,True
+uci_20141028_f00_nominal,uci,11,2014-10-28,0,0,none,none,none,356,90,nominal,{},2135708296,True
+uci_20141028_f01_nominal,uci,11,2014-10-28,1,1,A1,measurement,pulse,356,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",2147058053,True
+uci_20141028_f02_nominal,uci,11,2014-10-28,2,1,A1,measurement,ramp,356,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1902676484,True
+uci_20141028_f03_nominal,uci,11,2014-10-28,3,4,A1,control,pulse,356,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",2709646694,True
+uci_20141028_f04_nominal,uci,11,2014-10-28,4,4,A1,control,ramp,356,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1973967694,True
+uci_20141028_f05_nominal,uci,11,2014-10-28,5,2,A2,measurement,pulse,356,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",2920354443,True
+uci_20141028_f06_nominal,uci,11,2014-10-28,6,2,A2,measurement,ramp,356,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2007539170,True
+uci_20141028_f07_nominal,uci,11,2014-10-28,7,5,A2,control,pulse,356,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",898305341,True
+uci_20141028_f08_nominal,uci,11,2014-10-28,8,5,A2,control,ramp,356,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2941051801,True
+uci_20141028_f09_nominal,uci,11,2014-10-28,9,3,A3,measurement,pulse,356,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",2967502357,True
+uci_20141028_f10_nominal,uci,11,2014-10-28,10,3,A3,measurement,ramp,356,90,nominal,"{""slope"": 0.3, ""direction"": 1}",490778815,True
+uci_20141028_f11_nominal,uci,11,2014-10-28,11,6,A3,control,pulse,356,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 15}",3414446705,True
+uci_20141028_f12_nominal,uci,11,2014-10-28,12,6,A3,control,ramp,356,90,nominal,"{""slope"": 0.5, ""direction"": -1}",4183683856,True
+uci_20141212_f00_nominal,uci,13,2014-12-12,0,0,none,none,none,1156,90,nominal,{},327328274,True
+uci_20141212_f01_nominal,uci,13,2014-12-12,1,1,A1,measurement,pulse,1156,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",3882430025,True
+uci_20141212_f02_nominal,uci,13,2014-12-12,2,1,A1,measurement,ramp,1156,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1749128013,True
+uci_20141212_f03_nominal,uci,13,2014-12-12,3,4,A1,control,pulse,1156,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 10}",399215386,True
+uci_20141212_f04_nominal,uci,13,2014-12-12,4,4,A1,control,ramp,1156,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3127077354,True
+uci_20141212_f05_nominal,uci,13,2014-12-12,5,2,A2,measurement,pulse,1156,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",1374048827,True
+uci_20141212_f06_nominal,uci,13,2014-12-12,6,2,A2,measurement,ramp,1156,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3105761479,True
+uci_20141212_f07_nominal,uci,13,2014-12-12,7,5,A2,control,pulse,1156,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 10}",3355984002,True
+uci_20141212_f08_nominal,uci,13,2014-12-12,8,5,A2,control,ramp,1156,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2219616132,True
+uci_20141212_f09_nominal,uci,13,2014-12-12,9,3,A3,measurement,pulse,1156,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",4133138359,True
+uci_20141212_f10_nominal,uci,13,2014-12-12,10,3,A3,measurement,ramp,1156,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3069399906,True
+uci_20141212_f11_nominal,uci,13,2014-12-12,11,6,A3,control,pulse,1156,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",3674709381,True
+uci_20141212_f12_nominal,uci,13,2014-12-12,12,6,A3,control,ramp,1156,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1684989525,True
+opsd_20151207_f00_nominal,opsd,1,2015-12-07,0,0,none,none,none,178,90,nominal,{},3989585414,True
+opsd_20151207_f01_nominal,opsd,1,2015-12-07,1,1,A1,measurement,pulse,178,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",485119236,True
+opsd_20151207_f02_nominal,opsd,1,2015-12-07,2,1,A1,measurement,ramp,178,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1494627978,True
+opsd_20151207_f03_nominal,opsd,1,2015-12-07,3,4,A1,control,pulse,178,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",3335521727,True
+opsd_20151207_f04_nominal,opsd,1,2015-12-07,4,4,A1,control,ramp,178,90,nominal,"{""slope"": 0.7, ""direction"": 1}",794083832,True
+opsd_20151207_f05_nominal,opsd,1,2015-12-07,5,2,A2,measurement,pulse,178,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 15}",716709603,True
+opsd_20151207_f06_nominal,opsd,1,2015-12-07,6,2,A2,measurement,ramp,178,90,nominal,"{""slope"": 0.7, ""direction"": 1}",246912636,True
+opsd_20151207_f07_nominal,opsd,1,2015-12-07,7,5,A2,control,pulse,178,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",2579255642,True
+opsd_20151207_f08_nominal,opsd,1,2015-12-07,8,5,A2,control,ramp,178,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2475674912,True
+opsd_20151207_f09_nominal,opsd,1,2015-12-07,9,3,A3,measurement,pulse,178,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 10}",115450191,True
+opsd_20151207_f10_nominal,opsd,1,2015-12-07,10,3,A3,measurement,ramp,178,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3365083586,True
+opsd_20151207_f11_nominal,opsd,1,2015-12-07,11,6,A3,control,pulse,178,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",1263950867,True
+opsd_20151207_f12_nominal,opsd,1,2015-12-07,12,6,A3,control,ramp,178,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3148812933,True
+opsd_20160225_f00_nominal,opsd,3,2016-02-25,0,0,none,none,none,532,90,nominal,{},3335115636,True
+opsd_20160225_f01_nominal,opsd,3,2016-02-25,1,1,A1,measurement,pulse,532,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",2525561897,True
+opsd_20160225_f02_nominal,opsd,3,2016-02-25,2,1,A1,measurement,ramp,532,90,nominal,"{""slope"": 0.3, ""direction"": -1}",114413485,True
+opsd_20160225_f03_nominal,opsd,3,2016-02-25,3,4,A1,control,pulse,532,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 6}",3913657617,True
+opsd_20160225_f04_nominal,opsd,3,2016-02-25,4,4,A1,control,ramp,532,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2650087315,True
+opsd_20160225_f05_nominal,opsd,3,2016-02-25,5,2,A2,measurement,pulse,532,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 6}",3026266399,True
+opsd_20160225_f06_nominal,opsd,3,2016-02-25,6,2,A2,measurement,ramp,532,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2865517087,True
+opsd_20160225_f07_nominal,opsd,3,2016-02-25,7,5,A2,control,pulse,532,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",1839304576,True
+opsd_20160225_f08_nominal,opsd,3,2016-02-25,8,5,A2,control,ramp,532,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1685256948,True
+opsd_20160225_f09_nominal,opsd,3,2016-02-25,9,3,A3,measurement,pulse,532,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",1991127229,True
+opsd_20160225_f10_nominal,opsd,3,2016-02-25,10,3,A3,measurement,ramp,532,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3121840580,True
+opsd_20160225_f11_nominal,opsd,3,2016-02-25,11,6,A3,control,pulse,532,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",3398524267,True
+opsd_20160225_f12_nominal,opsd,3,2016-02-25,12,6,A3,control,ramp,532,90,nominal,"{""slope"": 0.7, ""direction"": 1}",3421282000,True
+opsd_20160626_f00_nominal,opsd,5,2016-06-26,0,0,none,none,none,634,90,nominal,{},2498628116,True
+opsd_20160626_f01_nominal,opsd,5,2016-06-26,1,1,A1,measurement,pulse,634,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 15}",2998319964,True
+opsd_20160626_f02_nominal,opsd,5,2016-06-26,2,1,A1,measurement,ramp,634,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1195590121,True
+opsd_20160626_f03_nominal,opsd,5,2016-06-26,3,4,A1,control,pulse,634,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",2105371586,True
+opsd_20160626_f04_nominal,opsd,5,2016-06-26,4,4,A1,control,ramp,634,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2534967376,True
+opsd_20160626_f05_nominal,opsd,5,2016-06-26,5,2,A2,measurement,pulse,634,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",910448309,True
+opsd_20160626_f06_nominal,opsd,5,2016-06-26,6,2,A2,measurement,ramp,634,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1272084114,True
+opsd_20160626_f07_nominal,opsd,5,2016-06-26,7,5,A2,control,pulse,634,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 15}",191563998,True
+opsd_20160626_f08_nominal,opsd,5,2016-06-26,8,5,A2,control,ramp,634,90,nominal,"{""slope"": 0.5, ""direction"": 1}",4064263921,True
+opsd_20160626_f09_nominal,opsd,5,2016-06-26,9,3,A3,measurement,pulse,634,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",634019861,True
+opsd_20160626_f10_nominal,opsd,5,2016-06-26,10,3,A3,measurement,ramp,634,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3368382592,True
+opsd_20160626_f11_nominal,opsd,5,2016-06-26,11,6,A3,control,pulse,634,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",1054011901,True
+opsd_20160626_f12_nominal,opsd,5,2016-06-26,12,6,A3,control,ramp,634,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1836196825,True
+opsd_20170220_f00_nominal,opsd,7,2017-02-20,0,0,none,none,none,491,90,nominal,{},3657083250,True
+opsd_20170220_f01_nominal,opsd,7,2017-02-20,1,1,A1,measurement,pulse,491,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",1934340997,True
+opsd_20170220_f02_nominal,opsd,7,2017-02-20,2,1,A1,measurement,ramp,491,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1774618488,True
+opsd_20170220_f03_nominal,opsd,7,2017-02-20,3,4,A1,control,pulse,491,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",3368991821,True
+opsd_20170220_f04_nominal,opsd,7,2017-02-20,4,4,A1,control,ramp,491,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2957800379,True
+opsd_20170220_f05_nominal,opsd,7,2017-02-20,5,2,A2,measurement,pulse,491,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",1152994211,True
+opsd_20170220_f06_nominal,opsd,7,2017-02-20,6,2,A2,measurement,ramp,491,90,nominal,"{""slope"": 0.7, ""direction"": 1}",3286483122,True
+opsd_20170220_f07_nominal,opsd,7,2017-02-20,7,5,A2,control,pulse,491,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",1257844228,True
+opsd_20170220_f08_nominal,opsd,7,2017-02-20,8,5,A2,control,ramp,491,90,nominal,"{""slope"": 0.5, ""direction"": -1}",299475959,True
+opsd_20170220_f09_nominal,opsd,7,2017-02-20,9,3,A3,measurement,pulse,491,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 15}",4196085733,True
+opsd_20170220_f10_nominal,opsd,7,2017-02-20,10,3,A3,measurement,ramp,491,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1816345774,True
+opsd_20170220_f11_nominal,opsd,7,2017-02-20,11,6,A3,control,pulse,491,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",2210415573,True
+opsd_20170220_f12_nominal,opsd,7,2017-02-20,12,6,A3,control,ramp,491,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1580495158,True
+opsd_20170515_f00_nominal,opsd,9,2017-05-15,0,0,none,none,none,169,90,nominal,{},1288768256,True
+opsd_20170515_f01_nominal,opsd,9,2017-05-15,1,1,A1,measurement,pulse,169,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",1168149957,True
+opsd_20170515_f02_nominal,opsd,9,2017-05-15,2,1,A1,measurement,ramp,169,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2462285176,True
+opsd_20170515_f03_nominal,opsd,9,2017-05-15,3,4,A1,control,pulse,169,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",96418212,True
+opsd_20170515_f04_nominal,opsd,9,2017-05-15,4,4,A1,control,ramp,169,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3759280744,True
+opsd_20170515_f05_nominal,opsd,9,2017-05-15,5,2,A2,measurement,pulse,169,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",3683890069,True
+opsd_20170515_f06_nominal,opsd,9,2017-05-15,6,2,A2,measurement,ramp,169,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1675494445,True
+opsd_20170515_f07_nominal,opsd,9,2017-05-15,7,5,A2,control,pulse,169,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",3758925768,True
+opsd_20170515_f08_nominal,opsd,9,2017-05-15,8,5,A2,control,ramp,169,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1885734685,True
+opsd_20170515_f09_nominal,opsd,9,2017-05-15,9,3,A3,measurement,pulse,169,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",125926830,True
+opsd_20170515_f10_nominal,opsd,9,2017-05-15,10,3,A3,measurement,ramp,169,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3050490308,True
+opsd_20170515_f11_nominal,opsd,9,2017-05-15,11,6,A3,control,pulse,169,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",2431234668,True
+opsd_20170515_f12_nominal,opsd,9,2017-05-15,12,6,A3,control,ramp,169,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1998451998,True
+opsd_20170819_f00_nominal,opsd,11,2017-08-19,0,0,none,none,none,90,90,nominal,{},1612629324,True
+opsd_20170819_f01_nominal,opsd,11,2017-08-19,1,1,A1,measurement,pulse,90,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",262683152,True
+opsd_20170819_f02_nominal,opsd,11,2017-08-19,2,1,A1,measurement,ramp,90,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1031099971,True
+opsd_20170819_f03_nominal,opsd,11,2017-08-19,3,4,A1,control,pulse,90,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",150364746,True
+opsd_20170819_f04_nominal,opsd,11,2017-08-19,4,4,A1,control,ramp,90,90,nominal,"{""slope"": 0.5, ""direction"": -1}",742356981,True
+opsd_20170819_f05_nominal,opsd,11,2017-08-19,5,2,A2,measurement,pulse,90,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",3294429840,True
+opsd_20170819_f06_nominal,opsd,11,2017-08-19,6,2,A2,measurement,ramp,90,90,nominal,"{""slope"": 0.7, ""direction"": -1}",602873824,True
+opsd_20170819_f07_nominal,opsd,11,2017-08-19,7,5,A2,control,pulse,90,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",1819503349,True
+opsd_20170819_f08_nominal,opsd,11,2017-08-19,8,5,A2,control,ramp,90,90,nominal,"{""slope"": 0.3, ""direction"": -1}",2617905887,True
+opsd_20170819_f09_nominal,opsd,11,2017-08-19,9,3,A3,measurement,pulse,90,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",1242866432,True
+opsd_20170819_f10_nominal,opsd,11,2017-08-19,10,3,A3,measurement,ramp,90,90,nominal,"{""slope"": 0.3, ""direction"": -1}",3516915177,True
+opsd_20170819_f11_nominal,opsd,11,2017-08-19,11,6,A3,control,pulse,90,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 10}",929707315,True
+opsd_20170819_f12_nominal,opsd,11,2017-08-19,12,6,A3,control,ramp,90,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3034148197,True
+opsd_20180103_f00_nominal,opsd,13,2018-01-03,0,0,none,none,none,1133,90,nominal,{},935208090,True
+opsd_20180103_f01_nominal,opsd,13,2018-01-03,1,1,A1,measurement,pulse,1133,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",1553197049,True
+opsd_20180103_f02_nominal,opsd,13,2018-01-03,2,1,A1,measurement,ramp,1133,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1152882901,True
+opsd_20180103_f03_nominal,opsd,13,2018-01-03,3,4,A1,control,pulse,1133,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",3371263539,True
+opsd_20180103_f04_nominal,opsd,13,2018-01-03,4,4,A1,control,ramp,1133,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3935739253,True
+opsd_20180103_f05_nominal,opsd,13,2018-01-03,5,2,A2,measurement,pulse,1133,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 15}",3547745809,True
+opsd_20180103_f06_nominal,opsd,13,2018-01-03,6,2,A2,measurement,ramp,1133,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2192872328,True
+opsd_20180103_f07_nominal,opsd,13,2018-01-03,7,5,A2,control,pulse,1133,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",588485170,True
+opsd_20180103_f08_nominal,opsd,13,2018-01-03,8,5,A2,control,ramp,1133,90,nominal,"{""slope"": 0.3, ""direction"": 1}",4016865242,True
+opsd_20180103_f09_nominal,opsd,13,2018-01-03,9,3,A3,measurement,pulse,1133,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 10}",3053551152,True
+opsd_20180103_f10_nominal,opsd,13,2018-01-03,10,3,A3,measurement,ramp,1133,90,nominal,"{""slope"": 0.3, ""direction"": -1}",3261975923,True
+opsd_20180103_f11_nominal,opsd,13,2018-01-03,11,6,A3,control,pulse,1133,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",4025599332,True
+opsd_20180103_f12_nominal,opsd,13,2018-01-03,12,6,A3,control,ramp,1133,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3801026733,True
+opsd_raw_20151207_f00_nominal,opsd_raw,1,2015-12-07,0,0,none,none,none,162,90,nominal,{},1968446016,True
+opsd_raw_20151207_f01_nominal,opsd_raw,1,2015-12-07,1,1,A1,measurement,pulse,162,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",2898560978,True
+opsd_raw_20151207_f02_nominal,opsd_raw,1,2015-12-07,2,1,A1,measurement,ramp,162,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3141600032,True
+opsd_raw_20151207_f03_nominal,opsd_raw,1,2015-12-07,3,4,A1,control,pulse,162,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 10}",1404106244,True
+opsd_raw_20151207_f04_nominal,opsd_raw,1,2015-12-07,4,4,A1,control,ramp,162,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1565608409,True
+opsd_raw_20151207_f05_nominal,opsd_raw,1,2015-12-07,5,2,A2,measurement,pulse,162,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",4206367403,True
+opsd_raw_20151207_f06_nominal,opsd_raw,1,2015-12-07,6,2,A2,measurement,ramp,162,90,nominal,"{""slope"": 0.5, ""direction"": 1}",3403922993,True
+opsd_raw_20151207_f07_nominal,opsd_raw,1,2015-12-07,7,5,A2,control,pulse,162,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",3788536507,True
+opsd_raw_20151207_f08_nominal,opsd_raw,1,2015-12-07,8,5,A2,control,ramp,162,90,nominal,"{""slope"": 0.7, ""direction"": -1}",4005674697,True
+opsd_raw_20151207_f09_nominal,opsd_raw,1,2015-12-07,9,3,A3,measurement,pulse,162,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",3328798674,True
+opsd_raw_20151207_f10_nominal,opsd_raw,1,2015-12-07,10,3,A3,measurement,ramp,162,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2832503291,True
+opsd_raw_20151207_f11_nominal,opsd_raw,1,2015-12-07,11,6,A3,control,pulse,162,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",665022970,True
+opsd_raw_20151207_f12_nominal,opsd_raw,1,2015-12-07,12,6,A3,control,ramp,162,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1725326371,True
+opsd_raw_20160225_f00_nominal,opsd_raw,3,2016-02-25,0,0,none,none,none,606,90,nominal,{},2552327280,True
+opsd_raw_20160225_f01_nominal,opsd_raw,3,2016-02-25,1,1,A1,measurement,pulse,606,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",4262378991,True
+opsd_raw_20160225_f02_nominal,opsd_raw,3,2016-02-25,2,1,A1,measurement,ramp,606,90,nominal,"{""slope"": 0.5, ""direction"": 1}",1491438733,True
+opsd_raw_20160225_f03_nominal,opsd_raw,3,2016-02-25,3,4,A1,control,pulse,606,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",1903561793,True
+opsd_raw_20160225_f04_nominal,opsd_raw,3,2016-02-25,4,4,A1,control,ramp,606,90,nominal,"{""slope"": 0.7, ""direction"": -1}",713402752,True
+opsd_raw_20160225_f05_nominal,opsd_raw,3,2016-02-25,5,2,A2,measurement,pulse,606,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",1875081719,True
+opsd_raw_20160225_f06_nominal,opsd_raw,3,2016-02-25,6,2,A2,measurement,ramp,606,90,nominal,"{""slope"": 0.7, ""direction"": -1}",2180664887,True
+opsd_raw_20160225_f07_nominal,opsd_raw,3,2016-02-25,7,5,A2,control,pulse,606,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",4208198690,True
+opsd_raw_20160225_f08_nominal,opsd_raw,3,2016-02-25,8,5,A2,control,ramp,606,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1463772296,True
+opsd_raw_20160225_f09_nominal,opsd_raw,3,2016-02-25,9,3,A3,measurement,pulse,606,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 6}",2255874791,True
+opsd_raw_20160225_f10_nominal,opsd_raw,3,2016-02-25,10,3,A3,measurement,ramp,606,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2117425112,True
+opsd_raw_20160225_f11_nominal,opsd_raw,3,2016-02-25,11,6,A3,control,pulse,606,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",95419071,True
+opsd_raw_20160225_f12_nominal,opsd_raw,3,2016-02-25,12,6,A3,control,ramp,606,90,nominal,"{""slope"": 0.7, ""direction"": 1}",860856873,True
+opsd_raw_20160626_f00_nominal,opsd_raw,5,2016-06-26,0,0,none,none,none,178,90,nominal,{},2244103356,True
+opsd_raw_20160626_f01_nominal,opsd_raw,5,2016-06-26,1,1,A1,measurement,pulse,178,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 6}",2419940409,True
+opsd_raw_20160626_f02_nominal,opsd_raw,5,2016-06-26,2,1,A1,measurement,ramp,178,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1497726898,True
+opsd_raw_20160626_f03_nominal,opsd_raw,5,2016-06-26,3,4,A1,control,pulse,178,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",3913927946,True
+opsd_raw_20160626_f04_nominal,opsd_raw,5,2016-06-26,4,4,A1,control,ramp,178,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2271555213,True
+opsd_raw_20160626_f05_nominal,opsd_raw,5,2016-06-26,5,2,A2,measurement,pulse,178,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.3, ""period_min"": 10}",3795312575,True
+opsd_raw_20160626_f06_nominal,opsd_raw,5,2016-06-26,6,2,A2,measurement,ramp,178,90,nominal,"{""slope"": 0.5, ""direction"": 1}",2787875830,True
+opsd_raw_20160626_f07_nominal,opsd_raw,5,2016-06-26,7,5,A2,control,pulse,178,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 15}",3288299901,True
+opsd_raw_20160626_f08_nominal,opsd_raw,5,2016-06-26,8,5,A2,control,ramp,178,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1534384295,True
+opsd_raw_20160626_f09_nominal,opsd_raw,5,2016-06-26,9,3,A3,measurement,pulse,178,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 15}",3592838634,True
+opsd_raw_20160626_f10_nominal,opsd_raw,5,2016-06-26,10,3,A3,measurement,ramp,178,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2592163052,True
+opsd_raw_20160626_f11_nominal,opsd_raw,5,2016-06-26,11,6,A3,control,pulse,178,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 10}",2484331304,True
+opsd_raw_20160626_f12_nominal,opsd_raw,5,2016-06-26,12,6,A3,control,ramp,178,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1612308341,True
+opsd_raw_20170220_f00_nominal,opsd_raw,7,2017-02-20,0,0,none,none,none,191,90,nominal,{},4186321860,True
+opsd_raw_20170220_f01_nominal,opsd_raw,7,2017-02-20,1,1,A1,measurement,pulse,191,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.5, ""period_min"": 10}",1010028786,True
+opsd_raw_20170220_f02_nominal,opsd_raw,7,2017-02-20,2,1,A1,measurement,ramp,191,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1103581783,True
+opsd_raw_20170220_f03_nominal,opsd_raw,7,2017-02-20,3,4,A1,control,pulse,191,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",2558534944,True
+opsd_raw_20170220_f04_nominal,opsd_raw,7,2017-02-20,4,4,A1,control,ramp,191,90,nominal,"{""slope"": 0.5, ""direction"": 1}",775530420,True
+opsd_raw_20170220_f05_nominal,opsd_raw,7,2017-02-20,5,2,A2,measurement,pulse,191,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 10}",1296697419,True
+opsd_raw_20170220_f06_nominal,opsd_raw,7,2017-02-20,6,2,A2,measurement,ramp,191,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2533484104,True
+opsd_raw_20170220_f07_nominal,opsd_raw,7,2017-02-20,7,5,A2,control,pulse,191,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",951305992,True
+opsd_raw_20170220_f08_nominal,opsd_raw,7,2017-02-20,8,5,A2,control,ramp,191,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1434606666,True
+opsd_raw_20170220_f09_nominal,opsd_raw,7,2017-02-20,9,3,A3,measurement,pulse,191,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",3870908836,True
+opsd_raw_20170220_f10_nominal,opsd_raw,7,2017-02-20,10,3,A3,measurement,ramp,191,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2411380630,True
+opsd_raw_20170220_f11_nominal,opsd_raw,7,2017-02-20,11,6,A3,control,pulse,191,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.5, ""period_min"": 15}",1808779774,True
+opsd_raw_20170220_f12_nominal,opsd_raw,7,2017-02-20,12,6,A3,control,ramp,191,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1817490508,True
+opsd_raw_20170515_f00_nominal,opsd_raw,9,2017-05-15,0,0,none,none,none,594,90,nominal,{},2991733428,True
+opsd_raw_20170515_f01_nominal,opsd_raw,9,2017-05-15,1,1,A1,measurement,pulse,594,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 6}",1337647304,True
+opsd_raw_20170515_f02_nominal,opsd_raw,9,2017-05-15,2,1,A1,measurement,ramp,594,90,nominal,"{""slope"": 0.3, ""direction"": 1}",333222192,True
+opsd_raw_20170515_f03_nominal,opsd_raw,9,2017-05-15,3,4,A1,control,pulse,594,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 6}",3246545892,True
+opsd_raw_20170515_f04_nominal,opsd_raw,9,2017-05-15,4,4,A1,control,ramp,594,90,nominal,"{""slope"": 0.5, ""direction"": -1}",1892587883,True
+opsd_raw_20170515_f05_nominal,opsd_raw,9,2017-05-15,5,2,A2,measurement,pulse,594,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.3, ""period_min"": 6}",554326131,True
+opsd_raw_20170515_f06_nominal,opsd_raw,9,2017-05-15,6,2,A2,measurement,ramp,594,90,nominal,"{""slope"": 0.5, ""direction"": -1}",2569744764,True
+opsd_raw_20170515_f07_nominal,opsd_raw,9,2017-05-15,7,5,A2,control,pulse,594,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",862936807,True
+opsd_raw_20170515_f08_nominal,opsd_raw,9,2017-05-15,8,5,A2,control,ramp,594,90,nominal,"{""slope"": 0.7, ""direction"": -1}",1353455951,True
+opsd_raw_20170515_f09_nominal,opsd_raw,9,2017-05-15,9,3,A3,measurement,pulse,594,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.5, ""period_min"": 15}",2436615411,True
+opsd_raw_20170515_f10_nominal,opsd_raw,9,2017-05-15,10,3,A3,measurement,ramp,594,90,nominal,"{""slope"": 0.7, ""direction"": -1}",3169712538,True
+opsd_raw_20170515_f11_nominal,opsd_raw,9,2017-05-15,11,6,A3,control,pulse,594,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 15}",4224036986,True
+opsd_raw_20170515_f12_nominal,opsd_raw,9,2017-05-15,12,6,A3,control,ramp,594,90,nominal,"{""slope"": 0.3, ""direction"": 1}",2154685915,True
+opsd_raw_20170819_f00_nominal,opsd_raw,11,2017-08-19,0,0,none,none,none,1088,90,nominal,{},1909491486,True
+opsd_raw_20170819_f01_nominal,opsd_raw,11,2017-08-19,1,1,A1,measurement,pulse,1088,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",3551105749,True
+opsd_raw_20170819_f02_nominal,opsd_raw,11,2017-08-19,2,1,A1,measurement,ramp,1088,90,nominal,"{""slope"": 0.5, ""direction"": -1}",861199360,True
+opsd_raw_20170819_f03_nominal,opsd_raw,11,2017-08-19,3,4,A1,control,pulse,1088,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",4140600886,True
+opsd_raw_20170819_f04_nominal,opsd_raw,11,2017-08-19,4,4,A1,control,ramp,1088,90,nominal,"{""slope"": 0.7, ""direction"": 1}",1264575782,True
+opsd_raw_20170819_f05_nominal,opsd_raw,11,2017-08-19,5,2,A2,measurement,pulse,1088,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",1235335707,True
+opsd_raw_20170819_f06_nominal,opsd_raw,11,2017-08-19,6,2,A2,measurement,ramp,1088,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2704760724,True
+opsd_raw_20170819_f07_nominal,opsd_raw,11,2017-08-19,7,5,A2,control,pulse,1088,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 10}",1899501208,True
+opsd_raw_20170819_f08_nominal,opsd_raw,11,2017-08-19,8,5,A2,control,ramp,1088,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3564467071,True
+opsd_raw_20170819_f09_nominal,opsd_raw,11,2017-08-19,9,3,A3,measurement,pulse,1088,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.8, ""period_min"": 6}",416211200,True
+opsd_raw_20170819_f10_nominal,opsd_raw,11,2017-08-19,10,3,A3,measurement,ramp,1088,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1821795963,True
+opsd_raw_20170819_f11_nominal,opsd_raw,11,2017-08-19,11,6,A3,control,pulse,1088,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 10}",3168336772,True
+opsd_raw_20170819_f12_nominal,opsd_raw,11,2017-08-19,12,6,A3,control,ramp,1088,90,nominal,"{""slope"": 0.3, ""direction"": 1}",3158323357,True
+opsd_raw_20180103_f00_nominal,opsd_raw,13,2018-01-03,0,0,none,none,none,145,90,nominal,{},3284228680,True
+opsd_raw_20180103_f01_nominal,opsd_raw,13,2018-01-03,1,1,A1,measurement,pulse,145,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",3079630019,True
+opsd_raw_20180103_f02_nominal,opsd_raw,13,2018-01-03,2,1,A1,measurement,ramp,145,90,nominal,"{""slope"": 0.3, ""direction"": 1}",1434606906,True
+opsd_raw_20180103_f03_nominal,opsd_raw,13,2018-01-03,3,4,A1,control,pulse,145,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",890135326,True
+opsd_raw_20180103_f04_nominal,opsd_raw,13,2018-01-03,4,4,A1,control,ramp,145,90,nominal,"{""slope"": 0.7, ""direction"": 1}",2174193512,True
+opsd_raw_20180103_f05_nominal,opsd_raw,13,2018-01-03,5,2,A2,measurement,pulse,145,90,nominal,"{""magnitude"": 1.4, ""duty_cycle"": 0.3, ""period_min"": 6}",1641002840,True
+opsd_raw_20180103_f06_nominal,opsd_raw,13,2018-01-03,6,2,A2,measurement,ramp,145,90,nominal,"{""slope"": 0.7, ""direction"": -1}",4084080011,True
+opsd_raw_20180103_f07_nominal,opsd_raw,13,2018-01-03,7,5,A2,control,pulse,145,90,nominal,"{""magnitude"": 1.1, ""duty_cycle"": 0.8, ""period_min"": 15}",3861523332,True
+opsd_raw_20180103_f08_nominal,opsd_raw,13,2018-01-03,8,5,A2,control,ramp,145,90,nominal,"{""slope"": 0.5, ""direction"": -1}",3323564849,True
+opsd_raw_20180103_f09_nominal,opsd_raw,13,2018-01-03,9,3,A3,measurement,pulse,145,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 15}",1719149625,True
+opsd_raw_20180103_f10_nominal,opsd_raw,13,2018-01-03,10,3,A3,measurement,ramp,145,90,nominal,"{""slope"": 0.3, ""direction"": -1}",1379518918,True
+opsd_raw_20180103_f11_nominal,opsd_raw,13,2018-01-03,11,6,A3,control,pulse,145,90,nominal,"{""magnitude"": 0.9, ""duty_cycle"": 0.8, ""period_min"": 6}",1189548036,True
+opsd_raw_20180103_f12_nominal,opsd_raw,13,2018-01-03,12,6,A3,control,ramp,145,90,nominal,"{""slope"": 0.3, ""direction"": -1}",4279823927,True

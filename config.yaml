@@ -1,0 +1,173 @@
+# ============================================================================
+# FML DER-Security experiment configuration (v4 implementation)
+# ----------------------------------------------------------------------------
+# data_mode:
+#   real            -> requires 00_preflight.py to have fetched & verified the
+#                      real EULP / UCI / OPSD inputs. Publication runs.
+#   synthetic_smoke -> clearly-labeled NON-PUBLICATION run on synthetic load
+#                      profiles. Used when the real public datasets are not
+#                      reachable (e.g. egress-restricted sandbox). Every
+#                      artifact produced in this mode is stamped NON-PUBLICATION.
+#
+# run_profile:
+#   smoke        -> reduced but full-coverage sizes (all 7 classes, 13 families,
+#                   6 models, 5 RAMS policies, 3 domains) for fast end-to-end.
+#   publication  -> full v4 spec sizes (28 EULP days, 364 episodes, etc.)
+# ============================================================================
+
+version: v4.2
+phase: B                             # Phase B conditionally authorized after pre-execution checks
+data_mode: real
+run_profile: publication            # Phase B publication scale (authorized by FINAL_PREEXECUTION_CHECKS)
+label_nonpublication: false         # publication-grade run on fully-real inputs
+
+paths:
+  feeder_dss: feeder/IEEE13Nodeckt.dss
+  raw: data/raw
+  processed: data/processed
+  manifests: manifests
+  outputs: outputs_pub
+
+feeder:
+  name: IEEE13Nodeckt
+  source_repo: https://github.com/dss-extensions/electricdss-tst
+  source_commit: 3b208397160213cae4a9e2d0a7d1aa3528ce26e1
+  base_freq_hz: 60
+  # draft Figure-8 area map (phase-distributed clients)
+  area_map:
+    A1: ["650","632","633","634","671","680","692","675","670"]
+    A2: ["684","611","652"]
+    A3: ["645","646"]
+  # BESS connection points. phases/conn/kv verified against the pinned feeder.
+  bess:
+    BESS_675: {bus: "675", nodes: "1.2.3", conn: wye,   kv: 4.16, ctrl_mode: abc}
+    BESS_611: {bus: "611", nodes: "3",     conn: wye,   kv: 2.4,  ctrl_mode: c_neutral}
+    BESS_646: {bus: "646", nodes: "2.3",   conn: delta, kv: 4.16, ctrl_mode: bc_ll}
+
+bess_sizing:
+  # candidate ratings are chosen from local headroom, not a fixed 300-500 kW.
+  candidate_kw: [50, 75, 100, 150, 200, 250, 300, 400]
+  target_fraction: 0.4      # target rating ~ fraction of local connected load
+  kwh_per_kw: 2.0           # energy/power ratio (hours of rated discharge)
+  kva_headroom: 1.1         # inverter kVA = kva_headroom * rated kW
+  eff_charge: 0.95
+  eff_discharge: 0.95
+  soc_init: 0.50
+  soc_min: 0.20
+  soc_max: 0.90
+  stress_load_factors: [1.0, 1.49, 1.64]
+
+droop:
+  v_ref: 1.00
+  v_low: 0.95               # below -> discharge (inject P) to support voltage
+  v_high: 1.05              # above  -> charge   (absorb P) to lower voltage
+  deadband: 0.005
+  rate_limit_kw_per_min: 50 # ramp-rate limit on commanded power
+
+load:
+  interval_minutes: 15
+  control_step_minutes: 1   # 1-min QSTS controller/measurement/detection step
+  constant_power_factor: true
+  domains: ["eulp", "uci", "opsd", "opsd_raw"]
+
+scenarios:
+  # 7 classes: 0 normal; 1-3 measurement attack A1-A3; 4-6 control attack A1-A3
+  classes: 7
+  areas: ["A1","A2","A3"]
+  channels: ["measurement","control"]
+  waveforms: ["pulse","ramp"]
+  # 1 normal + 3 areas x 2 channels x 2 waveforms = 13 scenario families
+  episode_minutes: 90
+  clean_history_min: 30
+  disturbance_min: 30
+  recovery_min: 30
+  waveform:
+    pulse: {magnitude: [0.9, 1.1, 1.4], duty_cycle: [0.3, 0.5, 0.8]}
+    ramp:  {slope: [0.3, 0.5, 0.7], direction: [-1, 1]}
+  effective_tol: 1.0e-3     # tolerance for labeling effective corruption
+
+splits:
+  # phaseA_smoke: tiny real-source engineering smoke (pilot/train days only for choices)
+  phaseA_smoke:
+    eulp_days: {train: 2, val: 1, test: 1}
+    external_ref_days: 1
+    external_test_days: 1
+    consumers_per_area: 4
+  # publication: 28 EULP days (14 train / 7 val / 7 test); smoke scales down
+  smoke:
+    eulp_days: {train: 6, val: 3, test: 3}
+    external_ref_days: 3
+    external_test_days: 3
+    consumers_per_area: 8
+  publication:
+    eulp_days: {train: 14, val: 7, test: 7}
+    external_ref_days: 7
+    external_test_days: 7
+    consumers_per_area: 20
+
+# deterministic seasonal date selection (v4.2 fix: not first-available)
+date_selection:
+  seed: 20260101
+  seasonal_strata: 12          # spread chosen days across the year
+  exclude_old_v4_test: true    # fresh confirmatory test days must not reuse v4 test dates
+  inspected_dates_file: manifests/inspected_dates.json  # Phase A/A+ smoke dates excluded from Phase B (freshness)
+
+bootstrap_replicates: 2000  # source-day-grouped bootstrap replicates for detection CIs
+
+models:
+  no_local_outputs: 6       # No = 6 cut-layer activations per client (matches Tucker et al.)
+  rf:
+    n_estimators: 100
+    class_weight: balanced_subsample
+    depth_grid: [8, 12, 16, null]
+    min_leaf_grid: [1, 2, 4]
+  splitnn:
+    local_hidden: [64, 32]
+    cut_dim: 6
+    global_hidden: [32]
+    lr: 0.001
+    batch_size: 128
+    max_epochs: 100
+    patience: 15
+  seeds: [42, 43, 44]
+
+rams:
+  history_len: 20           # sample-and-hold baseline history length
+  confidence_threshold: 0.60  # fixed-gate ablation value (NOT validation-selected yet)
+  persistence: 3            # consecutive CLASS-CONSISTENT predictions before acting
+  cooldown: 5
+  max_history_age: 30       # enforced: stale history -> bounded fallback
+  suspect_persistence: 2    # steps of consistent non-normal evidence to enter SUSPECTED (freeze history)
+  recovery_verify_min: 5    # consecutive detector-normal minutes to confirm RECOVERY
+  study_band: [0.95, 1.05]
+  loc_threshold: 0.50       # min localization (area) confidence to target; else UNCERTAIN
+  chan_threshold: 0.60      # min channel-confidence to target; else UNCERTAIN (>0.5 so it can gate)
+  hist_admit_band: [0.80, 1.20]  # reported-voltage plausibility band for trusted-history admission
+  recovery_tolerance_pu: 0.002   # clean-reference recovery tolerance (offline metric)
+  # validation-only gate screening grid (Phase B sweep; protocol written in Phase A)
+  gate_grid:
+    thresholds: [0.30, 0.40, 0.50, 0.60, 0.70, 0.80]
+    persistences: [1, 2, 3, 5]
+
+acquire:
+  per_object_mb: 100
+  total_mb: 500
+  eulp:
+    s3_bucket: oedi-data-lake
+    resstock_prefix: nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/resstock_amy2018_release_1/timeseries_aggregates/
+    comstock_prefix: nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/timeseries_aggregates/
+    state: OK
+    upgrade: 0
+    weather_year: amy2018
+  uci:
+    url: https://archive.ics.uci.edu/static/public/321/electricityloaddiagrams20112014.zip
+    year: 2014
+    dst_exclude: ["2014-03-30", "2014-10-26"]
+  opsd:
+    url: https://data.open-power-system-data.org/household_data/2020-04-15/household_data_15min_singleindex.csv
+    metadata_url: https://data.open-power-system-data.org/household_data/2020-04-15/datapackage.json
+
+# OPSD physically-screened benchmark vs raw extreme-load stress (v4.2+)
+opsd_preprocess:
+  screen_cap_multiplier: 3.0   # predeclared feasibility cap from EULP training envelope (Phase B refines)
+  raw_stress: false            # true -> retain raw normalized OPSD as a labeled extreme-load stress arm (no cap)

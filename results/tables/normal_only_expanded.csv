@@ -1,0 +1,13 @@
+domain,policy,n_normal,n_source_days,false_intervention_rate,day_grouped_mean,day_grouped_sd,converged_frac
+eulp_test,predicted_fixed_gate,35.0,7.0,0.886,0.886,0.107,1.0
+eulp_test,predicted_optimized,35.0,7.0,0.029,0.029,0.076,1.0
+eulp_test,predicted_ungated,35.0,7.0,0.143,0.143,0.098,1.0
+opsd_raw_test,predicted_fixed_gate,35.0,7.0,0.971,0.971,0.076,0.9714
+opsd_raw_test,predicted_optimized,35.0,7.0,0.829,0.829,0.138,0.9714
+opsd_raw_test,predicted_ungated,35.0,7.0,0.971,0.971,0.076,0.9714
+opsd_test,predicted_fixed_gate,35.0,7.0,0.971,0.971,0.076,1.0
+opsd_test,predicted_optimized,35.0,7.0,0.857,0.857,0.151,1.0
+opsd_test,predicted_ungated,35.0,7.0,0.971,0.971,0.076,1.0
+uci_test,predicted_fixed_gate,35.0,7.0,0.886,0.886,0.157,1.0
+uci_test,predicted_optimized,35.0,7.0,0.2,0.2,0.115,1.0
+uci_test,predicted_ungated,35.0,7.0,0.343,0.343,0.098,1.0

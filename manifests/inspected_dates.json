@@ -1,0 +1,6 @@
+{
+  "_note": "Dates inspected during Phase A / A+ engineering smoke runs. Excluded from the Phase B publication partition so the confirmatory test set is never a date a developer has already looked at (audit item: OPSD 2017-02-19 leak).",
+  "eulp": ["2018-01-06", "2018-02-03", "2018-03-07", "2018-04-18"],
+  "uci": ["2014-02-03"],
+  "opsd": ["2017-02-19"]
+}
